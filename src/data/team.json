@@ -1,0 +1,7542 @@
+{
+  "meta": {
+    "teamName": "流浪者",
+    "teamNameEn": "WANDERERS FC",
+    "season": "2026",
+    "sourceFile": "数据表.xlsx",
+    "generatedAt": "2026-12-17T18:10:10",
+    "totalMatches": 62,
+    "statsMatches": 58,
+    "untrackedDates": [
+      "2026-04-25",
+      "2026-05-09",
+      "2026-06-02",
+      "2026-07-05"
+    ],
+    "completeScoreMatches": 56,
+    "totalPlayerGoals": 540.0,
+    "totalPlayerAssists": 478.9,
+    "totalAttendance": 631.5
+  },
+  "players": [
+    {
+      "id": "p01",
+      "name": "胡杨",
+      "goals": 21,
+      "assists": 23,
+      "attendance": 56
+    },
+    {
+      "id": "p02",
+      "name": "范晓萌",
+      "goals": 66,
+      "assists": 97.9,
+      "attendance": 54
+    },
+    {
+      "id": "p03",
+      "name": "唐毅",
+      "goals": 75,
+      "assists": 59,
+      "attendance": 53
+    },
+    {
+      "id": "p04",
+      "name": "杨守龙",
+      "goals": 131,
+      "assists": 60,
+      "attendance": 51
+    },
+    {
+      "id": "p05",
+      "name": "钱宇",
+      "goals": 7,
+      "assists": 7,
+      "attendance": 49.75
+    },
+    {
+      "id": "p06",
+      "name": "马帅",
+      "goals": 23,
+      "assists": 28,
+      "attendance": 39
+    },
+    {
+      "id": "p07",
+      "name": "陈科",
+      "goals": 39,
+      "assists": 32,
+      "attendance": 35.75
+    },
+    {
+      "id": "p08",
+      "name": "陈寅恪",
+      "goals": 2,
+      "assists": 5,
+      "attendance": 35
+    },
+    {
+      "id": "p09",
+      "name": "包绍龙",
+      "goals": 3,
+      "assists": 3,
+      "attendance": 28
+    },
+    {
+      "id": "p10",
+      "name": "邱焱",
+      "goals": 5,
+      "assists": 5,
+      "attendance": 24
+    },
+    {
+      "id": "p11",
+      "name": "刘林勇",
+      "goals": 23,
+      "assists": 28,
+      "attendance": 21
+    },
+    {
+      "id": "p12",
+      "name": "苏世杰",
+      "goals": 31,
+      "assists": 20,
+      "attendance": 19
+    },
+    {
+      "id": "p13",
+      "name": "阙龙",
+      "goals": 8,
+      "assists": 10,
+      "attendance": 19
+    },
+    {
+      "id": "p14",
+      "name": "朱淼",
+      "goals": 7,
+      "assists": 10.5,
+      "attendance": 18
+    },
+    {
+      "id": "p15",
+      "name": "吴恒锐",
+      "goals": 14,
+      "assists": 23,
+      "attendance": 17
+    },
+    {
+      "id": "p16",
+      "name": "黄继洲",
+      "goals": 7,
+      "assists": 4.5,
+      "attendance": 17
+    },
+    {
+      "id": "p17",
+      "name": "夏家豪",
+      "goals": 8,
+      "assists": 4,
+      "attendance": 14
+    },
+    {
+      "id": "p18",
+      "name": "Alex",
+      "goals": 5,
+      "assists": 13,
+      "attendance": 13
+    },
+    {
+      "id": "p19",
+      "name": "靳世鹏",
+      "goals": 12,
+      "assists": 5,
+      "attendance": 10
+    },
+    {
+      "id": "p20",
+      "name": "陈翔宇",
+      "goals": 31,
+      "assists": 15,
+      "attendance": 10
+    },
+    {
+      "id": "p21",
+      "name": "徐一杰",
+      "goals": 1,
+      "assists": 4,
+      "attendance": 8
+    },
+    {
+      "id": "p22",
+      "name": "詹思锐",
+      "goals": 4,
+      "assists": 1,
+      "attendance": 7
+    },
+    {
+      "id": "p23",
+      "name": "徐文风",
+      "goals": 2,
+      "assists": 3,
+      "attendance": 6
+    },
+    {
+      "id": "p24",
+      "name": "林宇",
+      "goals": 7,
+      "assists": 7,
+      "attendance": 6
+    },
+    {
+      "id": "p25",
+      "name": "李建堂",
+      "goals": 4,
+      "assists": 4,
+      "attendance": 4
+    },
+    {
+      "id": "p26",
+      "name": "曾梓奥",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 3
+    },
+    {
+      "id": "p27",
+      "name": "褚俊杰",
+      "goals": 1,
+      "assists": 1,
+      "attendance": 3
+    },
+    {
+      "id": "p28",
+      "name": "张一凡",
+      "goals": 2,
+      "assists": 4,
+      "attendance": 3
+    },
+    {
+      "id": "p29",
+      "name": "王予",
+      "goals": 0,
+      "assists": 1,
+      "attendance": 3
+    },
+    {
+      "id": "p30",
+      "name": "邢思伟",
+      "goals": 1,
+      "assists": 0,
+      "attendance": 2
+    },
+    {
+      "id": "p31",
+      "name": "江鸿鹄",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 1
+    },
+    {
+      "id": "p32",
+      "name": "万子寒",
+      "goals": 0,
+      "assists": 1,
+      "attendance": 1
+    },
+    {
+      "id": "p33",
+      "name": "苟旭辉",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 1
+    },
+    {
+      "id": "p34",
+      "name": "胡鼎",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 0
+    },
+    {
+      "id": "p35",
+      "name": "王登宇",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 0
+    },
+    {
+      "id": "p36",
+      "name": "李游",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 0
+    },
+    {
+      "id": "p37",
+      "name": "姜华涛",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 0
+    },
+    {
+      "id": "p38",
+      "name": "冯雪晨",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 0
+    },
+    {
+      "id": "p39",
+      "name": "杨奇",
+      "goals": 0,
+      "assists": 0,
+      "attendance": 0
+    }
+  ],
+  "matches": [
+    {
+      "id": "m01",
+      "seq": 1,
+      "date": "2026-01-08",
+      "venue": "三镇",
+      "format": "9人",
+      "attendanceRaw": "11+1",
+      "opponent": "提高班",
+      "resultRaw": "2比3",
+      "result": "loss",
+      "goalsFor": 2,
+      "goalsAgainst": 3,
+      "guests": [
+        "帅帅朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 0.8
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m02",
+      "seq": 2,
+      "date": "2026-01-15",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11",
+      "opponent": "国际博士联",
+      "resultRaw": "3比8",
+      "result": "loss",
+      "goalsFor": 3,
+      "goalsAgainst": 8,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 2
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m03",
+      "seq": 3,
+      "date": "2026-01-18",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11",
+      "opponent": "八沔",
+      "resultRaw": "10比4",
+      "result": "win",
+      "goalsFor": 10,
+      "goalsAgainst": 4,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 3
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m04",
+      "seq": 4,
+      "date": "2026-01-24",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "12+2",
+      "opponent": "宵夜天团",
+      "resultRaw": "9比5",
+      "result": "win",
+      "goalsFor": 9,
+      "goalsAgainst": 5,
+      "guests": [
+        "法雷奥队长",
+        "林宇朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 4
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 2
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m05",
+      "seq": 5,
+      "date": "2026-02-01",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "14",
+      "opponent": "0715",
+      "resultRaw": "17比2",
+      "result": "win",
+      "goalsFor": 17,
+      "goalsAgainst": 2,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 6
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 2
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 2
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 4
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 2
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m06",
+      "seq": 6,
+      "date": "2026-02-04",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9+1",
+      "opponent": "小马B队",
+      "resultRaw": "6比0",
+      "result": "win",
+      "goalsFor": 6,
+      "goalsAgainst": 0,
+      "guests": [
+        "小鹏朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m07",
+      "seq": 7,
+      "date": "2026-02-08",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11",
+      "opponent": "光谷飓风",
+      "resultRaw": "7比3",
+      "result": "win",
+      "goalsFor": 7,
+      "goalsAgainst": 3,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m08",
+      "seq": 8,
+      "date": "2026-02-11",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11+1",
+      "opponent": "塔尔萨之王（暴风）",
+      "resultRaw": "11比10",
+      "result": "win",
+      "goalsFor": 11,
+      "goalsAgainst": 10,
+      "guests": [
+        "邱少朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 3
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2.1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m09",
+      "seq": 9,
+      "date": "2026-02-22",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "8+2",
+      "opponent": "光谷未来",
+      "resultRaw": "17比5",
+      "result": "win",
+      "goalsFor": 17,
+      "goalsAgainst": 5,
+      "guests": [
+        "伞兵1",
+        "伞兵2"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 8
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 3
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 4
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 3
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1.5
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 0.5
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m10",
+      "seq": 10,
+      "date": "2026-02-27",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11+1",
+      "opponent": "光盾科技",
+      "resultRaw": "5比10",
+      "result": "loss",
+      "goalsFor": 5,
+      "goalsAgainst": 10,
+      "guests": [
+        "帅帅朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 0.5
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m11",
+      "seq": 11,
+      "date": "2026-03-03",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9",
+      "opponent": "海尔兄弟",
+      "resultRaw": "6比2",
+      "result": "win",
+      "goalsFor": 6,
+      "goalsAgainst": 2,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 2
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m12",
+      "seq": 12,
+      "date": "2026-03-08",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11+1",
+      "opponent": "孝汉联",
+      "resultRaw": "3比6",
+      "result": "loss",
+      "goalsFor": 3,
+      "goalsAgainst": 6,
+      "guests": [
+        "鸡队朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m13",
+      "seq": 13,
+      "date": "2026-03-18",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9+1",
+      "opponent": "宵夜天团",
+      "resultRaw": "8比7",
+      "result": "win",
+      "goalsFor": 8,
+      "goalsAgainst": 7,
+      "guests": [
+        "帅帅朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p22",
+          "name": "詹思锐",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m14",
+      "seq": 14,
+      "date": "2026-03-21",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11+1",
+      "opponent": "剑桥07",
+      "resultRaw": "7比3",
+      "result": "win",
+      "goalsFor": 7,
+      "goalsAgainst": 3,
+      "guests": [
+        "伞兵1"
+      ],
+      "scorers": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m15",
+      "seq": 15,
+      "date": "2026-03-25",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11",
+      "opponent": "剑桥07",
+      "resultRaw": "9比4",
+      "result": "win",
+      "goalsFor": 9,
+      "goalsAgainst": 4,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 4
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p27",
+          "name": "褚俊杰",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m16",
+      "seq": 16,
+      "date": "2026-03-28",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "12",
+      "opponent": "糊脚帮",
+      "resultRaw": "19比12",
+      "result": "win",
+      "goalsFor": 19,
+      "goalsAgainst": 12,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 9
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 4
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 4
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 3
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 3
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m17",
+      "seq": 17,
+      "date": "2026-04-10",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9+1",
+      "opponent": "德尔唯",
+      "resultRaw": "4比11",
+      "result": "loss",
+      "goalsFor": 4,
+      "goalsAgainst": 11,
+      "guests": [
+        "小徐朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m18",
+      "seq": 18,
+      "date": "2026-04-18",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11+1",
+      "opponent": "钢丝联",
+      "resultRaw": "11比5",
+      "result": "win",
+      "goalsFor": 11,
+      "goalsAgainst": 5,
+      "guests": [
+        "毅哥领导"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 6
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m19",
+      "seq": 19,
+      "date": "2026-04-23",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9+2",
+      "opponent": "祥云",
+      "resultRaw": "6比4",
+      "result": "win",
+      "goalsFor": 6,
+      "goalsAgainst": 4,
+      "guests": [
+        "马帅朋友",
+        "小褚朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p27",
+          "name": "褚俊杰",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m20",
+      "seq": 20,
+      "date": "2026-04-25",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "13+1",
+      "opponent": "海尔兄弟",
+      "resultRaw": "胜（未知）",
+      "result": "win",
+      "goalsFor": null,
+      "goalsAgainst": null,
+      "guests": [
+        "阙龙朋友"
+      ],
+      "scorers": [],
+      "assisters": [],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": false
+    },
+    {
+      "id": "m21",
+      "seq": 21,
+      "date": "2026-05-05",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9+1",
+      "opponent": "农鼎汇",
+      "resultRaw": "8比未知",
+      "result": "unknown",
+      "goalsFor": null,
+      "goalsAgainst": null,
+      "guests": [
+        "伞兵1"
+      ],
+      "scorers": [
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 4
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m22",
+      "seq": 22,
+      "date": "2026-05-09",
+      "venue": "三镇",
+      "format": "6人",
+      "attendanceRaw": "12+3",
+      "opponent": "内战",
+      "resultRaw": "平",
+      "result": "draw",
+      "goalsFor": null,
+      "goalsAgainst": null,
+      "guests": [
+        "小鹏朋友*3"
+      ],
+      "scorers": [],
+      "assisters": [],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p26",
+          "name": "曾梓奥",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": false
+    },
+    {
+      "id": "m23",
+      "seq": 23,
+      "date": "2026-05-13",
+      "venue": "聚星",
+      "format": "7人",
+      "attendanceRaw": "9",
+      "opponent": "老炮FC",
+      "resultRaw": "9比0",
+      "result": "win",
+      "goalsFor": 9,
+      "goalsAgainst": 0,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p26",
+          "name": "曾梓奥",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m24",
+      "seq": 24,
+      "date": "2026-05-16",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9",
+      "opponent": "八沔",
+      "resultRaw": "18比11",
+      "result": "win",
+      "goalsFor": 18,
+      "goalsAgainst": 11,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 6
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 3
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 5
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 4
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m25",
+      "seq": 25,
+      "date": "2026-05-23",
+      "venue": "汉加",
+      "format": "9人",
+      "attendanceRaw": "13+1",
+      "opponent": "华夏",
+      "resultRaw": "1比4",
+      "result": "loss",
+      "goalsFor": 1,
+      "goalsAgainst": 4,
+      "guests": [
+        "头哥朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m26",
+      "seq": 26,
+      "date": "2026-05-27",
+      "venue": "聚星",
+      "format": "7人",
+      "attendanceRaw": "11",
+      "opponent": "散班子",
+      "resultRaw": "14比7",
+      "result": "win",
+      "goalsFor": 14,
+      "goalsAgainst": 7,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 3
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 2
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 2
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p26",
+          "name": "曾梓奥",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m27",
+      "seq": 27,
+      "date": "2026-06-02",
+      "venue": "三镇",
+      "format": "4人",
+      "attendanceRaw": "9",
+      "opponent": "内战",
+      "resultRaw": "平",
+      "result": "draw",
+      "goalsFor": null,
+      "goalsAgainst": null,
+      "guests": [],
+      "scorers": [],
+      "assisters": [],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p30",
+          "name": "邢思伟",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": false
+    },
+    {
+      "id": "m28",
+      "seq": 28,
+      "date": "2026-06-06",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11+1",
+      "opponent": "暴风",
+      "resultRaw": "1比6",
+      "result": "loss",
+      "goalsFor": 1,
+      "goalsAgainst": 6,
+      "guests": [
+        "阙龙朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m29",
+      "seq": 29,
+      "date": "2026-06-11",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "11+2",
+      "opponent": "美院学生",
+      "resultRaw": "24比10",
+      "result": "win",
+      "goalsFor": 24,
+      "goalsAgainst": 10,
+      "guests": [
+        "科哥朋友*2"
+      ],
+      "scorers": [
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 7
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 3
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 3
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 2
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 3
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 2
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m30",
+      "seq": 30,
+      "date": "2026-06-14",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "12+1",
+      "opponent": "探索者",
+      "resultRaw": "18比14",
+      "result": "win",
+      "goalsFor": 18,
+      "goalsAgainst": 14,
+      "guests": [
+        "科哥朋友mmc"
+      ],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 6
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 4
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 2
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 3
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 1
+        },
+        {
+          "playerId": "p31",
+          "name": "江鸿鹄",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m31",
+      "seq": 31,
+      "date": "2026-06-17",
+      "venue": "聚星",
+      "format": "7人",
+      "attendanceRaw": "10",
+      "opponent": "圆弧老炮",
+      "resultRaw": "14比6",
+      "result": "win",
+      "goalsFor": 14,
+      "goalsAgainst": 6,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 4
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 3
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p27",
+          "name": "褚俊杰",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 5
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 3
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p27",
+          "name": "褚俊杰",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 1
+        },
+        {
+          "playerId": "p27",
+          "name": "褚俊杰",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m32",
+      "seq": 32,
+      "date": "2026-06-23",
+      "venue": "佛祖岭",
+      "format": "6人",
+      "attendanceRaw": "11人",
+      "opponent": "海尔兄弟",
+      "resultRaw": "27比16",
+      "result": "win",
+      "goalsFor": 27,
+      "goalsAgainst": 16,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 12
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 3
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 3
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 5
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 4
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 3
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m33",
+      "seq": 33,
+      "date": "2026-06-28",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "8+3",
+      "opponent": "八沔",
+      "resultRaw": "8比3",
+      "result": "win",
+      "goalsFor": 8,
+      "goalsAgainst": 3,
+      "guests": [
+        "科哥朋友*3"
+      ],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "李建堂",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m34",
+      "seq": 34,
+      "date": "2026-07-05",
+      "venue": "佛祖岭",
+      "format": "6人",
+      "attendanceRaw": "14",
+      "opponent": "内战",
+      "resultRaw": "平",
+      "result": "draw",
+      "goalsFor": null,
+      "goalsAgainst": null,
+      "guests": [],
+      "scorers": [],
+      "assisters": [],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": false
+    },
+    {
+      "id": "m35",
+      "seq": 35,
+      "date": "2026-07-11",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "14",
+      "opponent": "黄冈人",
+      "resultRaw": "10比10（平）",
+      "result": "draw",
+      "goalsFor": 10,
+      "goalsAgainst": 10,
+      "guests": [
+        "科哥朋友mmc"
+      ],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 4
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 3
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m36",
+      "seq": 36,
+      "date": "2026-07-18",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "10+4",
+      "opponent": "宵夜天团",
+      "resultRaw": "7比10",
+      "result": "loss",
+      "goalsFor": 7,
+      "goalsAgainst": 10,
+      "guests": [
+        "小万朋友*3",
+        "刘球王"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p32",
+          "name": "万子寒",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p32",
+          "name": "万子寒",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m37",
+      "seq": 37,
+      "date": "2026-07-22",
+      "venue": "汉加",
+      "format": "6人",
+      "attendanceRaw": "8+1",
+      "opponent": "救火队",
+      "resultRaw": "大胜（未知）",
+      "result": "win",
+      "goalsFor": null,
+      "goalsAgainst": null,
+      "guests": [
+        "小苏朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 2
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m38",
+      "seq": 38,
+      "date": "2026-07-26",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "10+3",
+      "opponent": "杂牌军",
+      "resultRaw": "4比3",
+      "result": "win",
+      "goalsFor": 4,
+      "goalsAgainst": 3,
+      "guests": [
+        "小万朋友*2",
+        "小苏朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m39",
+      "seq": 39,
+      "date": "2026-08-01",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "10",
+      "opponent": "场地老板队",
+      "resultRaw": "16比7",
+      "result": "win",
+      "goalsFor": 16,
+      "goalsAgainst": 7,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 4
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 4
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 4
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 5
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 3
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m40",
+      "seq": 40,
+      "date": "2026-08-05",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11",
+      "opponent": "三镇青年星",
+      "resultRaw": "3比7",
+      "result": "loss",
+      "goalsFor": 3,
+      "goalsAgainst": 7,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 0.5
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m41",
+      "seq": 41,
+      "date": "2026-08-15",
+      "venue": "汉加",
+      "format": "6人",
+      "attendanceRaw": "9",
+      "opponent": "糊脚帮",
+      "resultRaw": "10比11",
+      "result": "loss",
+      "goalsFor": 10,
+      "goalsAgainst": 11,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 4
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 4
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 0.25
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m42",
+      "seq": 42,
+      "date": "2026-08-20",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "9+1",
+      "opponent": "光谷游侠",
+      "resultRaw": "12比10",
+      "result": "win",
+      "goalsFor": 12,
+      "goalsAgainst": 10,
+      "guests": [
+        "胡杨朋友"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 6
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 2
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 3
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 0.25
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "靳世鹏",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m43",
+      "seq": 43,
+      "date": "2026-08-29",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "9人",
+      "opponent": "海尔兄弟",
+      "resultRaw": "13比12",
+      "result": "win",
+      "goalsFor": 13,
+      "goalsAgainst": 12,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 4
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 2
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 4
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p17",
+          "name": "夏家豪",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m44",
+      "seq": 44,
+      "date": "2026-09-05",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "14+1",
+      "opponent": "武汉TFRM",
+      "resultRaw": "11比3",
+      "result": "win",
+      "goalsFor": 11,
+      "goalsAgainst": 3,
+      "guests": [
+        "陈宇"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 6
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 4
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p18",
+          "name": "Alex",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m45",
+      "seq": 45,
+      "date": "2026-09-13",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "8+2",
+      "opponent": "关山飓风",
+      "resultRaw": "8比10",
+      "result": "loss",
+      "goalsFor": 8,
+      "goalsAgainst": 10,
+      "guests": [
+        "马帅朋友*2"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 4
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m46",
+      "seq": 46,
+      "date": "2026-09-19",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "12+2",
+      "opponent": "宵夜天团",
+      "resultRaw": "8比7",
+      "result": "win",
+      "goalsFor": 8,
+      "goalsAgainst": 7,
+      "guests": [
+        "淼哥朋友*2"
+      ],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 4
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m47",
+      "seq": 47,
+      "date": "2026-09-26",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "9+2",
+      "opponent": "汉加小分队",
+      "resultRaw": "11比10",
+      "result": "win",
+      "goalsFor": 11,
+      "goalsAgainst": 10,
+      "guests": [
+        "小苏朋友",
+        "刘球王"
+      ],
+      "scorers": [
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 5
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m48",
+      "seq": 48,
+      "date": "2026-10-07",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11",
+      "opponent": "光谷之星",
+      "resultRaw": "28比7",
+      "result": "win",
+      "goalsFor": 28,
+      "goalsAgainst": 7,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 6
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 6
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 5
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 4
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 2
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 7
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 7
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 4
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m49",
+      "seq": 49,
+      "date": "2026-10-10",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "12",
+      "opponent": "百湖创汇",
+      "resultRaw": "6比4",
+      "result": "win",
+      "goalsFor": 6,
+      "goalsAgainst": 4,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 5
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        },
+        {
+          "playerId": "p29",
+          "name": "王予",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m50",
+      "seq": 50,
+      "date": "2026-10-17",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9",
+      "opponent": "感觉队",
+      "resultRaw": "18比7",
+      "result": "win",
+      "goalsFor": 18,
+      "goalsAgainst": 7,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 5
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 3
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 4
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 3
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p14",
+          "name": "朱淼",
+          "value": 1
+        },
+        {
+          "playerId": "p20",
+          "name": "陈翔宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m51",
+      "seq": 51,
+      "date": "2026-10-24",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "6+5",
+      "opponent": "光谷星河",
+      "resultRaw": "16比9",
+      "result": "win",
+      "goalsFor": 16,
+      "goalsAgainst": 9,
+      "guests": [
+        "科哥*5"
+      ],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 4
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 3
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 3
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 5
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m52",
+      "seq": 52,
+      "date": "2026-11-01",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "7+3",
+      "opponent": "0715",
+      "resultRaw": "10比3",
+      "result": "win",
+      "goalsFor": 10,
+      "goalsAgainst": 3,
+      "guests": [
+        "科哥*2",
+        "刘旭"
+      ],
+      "scorers": [
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 5
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m53",
+      "seq": 53,
+      "date": "2026-11-04",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "7+4",
+      "opponent": "誉天教育",
+      "resultRaw": "17比8",
+      "result": "win",
+      "goalsFor": 17,
+      "goalsAgainst": 8,
+      "guests": [
+        "马帅*2",
+        "刘旭",
+        "李岩"
+      ],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 4
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 3
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m54",
+      "seq": 54,
+      "date": "2026-11-08",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "8+1.5",
+      "opponent": "光谷春天",
+      "resultRaw": "7比7",
+      "result": "draw",
+      "goalsFor": 7,
+      "goalsAgainst": 7,
+      "guests": [
+        "马帅*1",
+        "赵队*0.5"
+      ],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p30",
+          "name": "邢思伟",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p30",
+          "name": "邢思伟",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m55",
+      "seq": 55,
+      "date": "2026-11-15",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "8+2",
+      "opponent": "八沔",
+      "resultRaw": "8比3",
+      "result": "win",
+      "goalsFor": 8,
+      "goalsAgainst": 3,
+      "guests": [
+        "科哥*2"
+      ],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "徐文风",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m56",
+      "seq": 56,
+      "date": "2026-11-19",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "10+1",
+      "opponent": "光谷动物园",
+      "resultRaw": "17比3",
+      "result": "win",
+      "goalsFor": 17,
+      "goalsAgainst": 3,
+      "guests": [
+        "试训*1"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 5
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 4
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p28",
+          "name": "张一凡",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p28",
+          "name": "张一凡",
+          "value": 3
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 3
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p28",
+          "name": "张一凡",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m57",
+      "seq": 57,
+      "date": "2026-11-22",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "9+1",
+      "opponent": "康园队",
+      "resultRaw": "9比7",
+      "result": "win",
+      "goalsFor": 9,
+      "goalsAgainst": 7,
+      "guests": [
+        "试训*1"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 4
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 3
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p28",
+          "name": "张一凡",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p28",
+          "name": "张一凡",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m58",
+      "seq": 58,
+      "date": "2026-11-24",
+      "venue": "洪山江滩",
+      "format": "8人",
+      "attendanceRaw": "9",
+      "opponent": "凯尔特人",
+      "resultRaw": "9比13",
+      "result": "loss",
+      "goalsFor": 9,
+      "goalsAgainst": 13,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 5
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p21",
+          "name": "徐一杰",
+          "value": 1
+        },
+        {
+          "playerId": "p28",
+          "name": "张一凡",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m59",
+      "seq": 59,
+      "date": "2026-11-29",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9+2",
+      "opponent": "壹佳队",
+      "resultRaw": "8比11",
+      "result": "loss",
+      "goalsFor": 8,
+      "goalsAgainst": 11,
+      "guests": [
+        "陈宇（免票）",
+        "壮壮"
+      ],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "苏世杰",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m60",
+      "seq": 60,
+      "date": "2026-12-02",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "9+1",
+      "opponent": "飞飞朋友队",
+      "resultRaw": "2比4",
+      "result": "loss",
+      "goalsFor": 2,
+      "goalsAgainst": 4,
+      "guests": [
+        "壮壮",
+        "杨守龙（免票）"
+      ],
+      "scorers": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p29",
+          "name": "王予",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m61",
+      "seq": 61,
+      "date": "2026-12-05",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "14",
+      "opponent": "海尔兄弟",
+      "resultRaw": "9比8",
+      "result": "win",
+      "goalsFor": 9,
+      "goalsAgainst": 8,
+      "guests": [],
+      "scorers": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 2
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 2
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        },
+        {
+          "playerId": "p29",
+          "name": "王予",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p16",
+          "name": "黄继洲",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        },
+        {
+          "playerId": "p29",
+          "name": "王予",
+          "value": 1
+        },
+        {
+          "playerId": "p33",
+          "name": "苟旭辉",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m62",
+      "seq": 62,
+      "date": "2026-12-11",
+      "venue": "三镇",
+      "format": "9人",
+      "attendanceRaw": "8+4",
+      "opponent": "海尔兄弟",
+      "resultRaw": "13比6",
+      "result": "win",
+      "goalsFor": 13,
+      "goalsAgainst": 6,
+      "guests": [
+        "海尔*4"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 5
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 2
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 5
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 2
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p10",
+          "name": "邱焱",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p13",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p24",
+          "name": "林宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    }
+  ]
+}

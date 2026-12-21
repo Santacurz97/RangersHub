@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.inspect/
+*.log
+.vite/
+test-results/
+screenshots/
+.pnpm-store/
+.DS_Store
+Thumbs.db
+~$*.xlsx
+.idea/
+.vscode/
+.env
+.env.*
+coverage/
