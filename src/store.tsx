@@ -12,6 +12,7 @@ import rawData from './data/team.json'
 import type {
   CreateSeasonInput,
   CreateSeasonResult,
+  CurrentUser,
   CustomPlayerRecord,
   Fixture,
   FixtureInput,
@@ -31,6 +32,7 @@ import { sortFixtures } from './lib/analytics'
 
 // Keep the existing key so v1 local data is migrated automatically on first load.
 const STORAGE_KEY = 'wanderers-fc-state-v1'
+const SESSION_KEY = 'wanderers-fc-session-v1'
 
 const BASE_DATA = rawData as unknown as TeamData
 const BASE_SEASON = String(BASE_DATA.meta.season || '2026')
@@ -242,6 +244,22 @@ function loadState(): PersistedState {
   }
 }
 
+function normalizeUsername(value: string): string {
+  return value.normalize('NFKC').replace(/\s+/g, ' ').trim()
+}
+
+function loadSession(): string | null {
+  try {
+    const raw = window.localStorage.getItem(SESSION_KEY)
+    if (!raw) return null
+    const parsed: unknown = JSON.parse(raw)
+    if (!isRecord(parsed) || typeof parsed.username !== 'string') return null
+    return normalizeUsername(parsed.username) || null
+  } catch {
+    return null
+  }
+}
+
 function createId(prefix: string): string {
   const random =
     typeof crypto !== 'undefined' && 'randomUUID' in crypto
@@ -445,6 +463,10 @@ interface TeamContextValue {
   state: PersistedState
   activeSeason: SeasonRecord
   activeSeasonId: string
+  currentUser: CurrentUser | null
+  sessionUsername: string | null
+  login: (username: string) => void
+  logout: () => void
   importDataset: (payload: { data: TeamData; fileName: string }) => void
   undoImport: () => void
   setActiveSeason: (seasonId: string) => void
@@ -464,6 +486,7 @@ const TeamContext = createContext<TeamContextValue | null>(null)
 
 export function TeamProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<PersistedState>(loadState)
+  const [sessionUsername, setSessionUsername] = useState<string | null>(loadSession)
   const [toast, setToast] = useState<Toast | null>(null)
 
   useEffect(() => {
@@ -475,6 +498,21 @@ export function TeamProvider({ children }: { children: ReactNode }) {
   }, [state])
 
   useEffect(() => {
+    try {
+      if (sessionUsername) {
+        window.localStorage.setItem(
+          SESSION_KEY,
+          JSON.stringify({ username: sessionUsername }),
+        )
+      } else {
+        window.localStorage.removeItem(SESSION_KEY)
+      }
+    } catch {
+      // The session still works in memory when storage is unavailable.
+    }
+  }, [sessionUsername])
+
+  useEffect(() => {
     if (!toast) return
     const timer = window.setTimeout(() => {
       setToast((current) => (current?.id === toast.id ? null : current))
@@ -484,6 +522,16 @@ export function TeamProvider({ children }: { children: ReactNode }) {
 
   const notify = useCallback((message: string, tone: ToastTone = 'success') => {
     setToast({ id: Date.now(), message, tone })
+  }, [])
+
+  const login = useCallback((username: string) => {
+    const normalized = normalizeUsername(username)
+    if (normalized) setSessionUsername(normalized)
+  }, [])
+
+  const logout = useCallback(() => {
+    setSessionUsername(null)
+    setToast(null)
   }, [])
 
   const activeSeason = useMemo(() => getActiveSeason(state), [state])
@@ -498,6 +546,45 @@ export function TeamProvider({ children }: { children: ReactNode }) {
     () => new Map(players.map((player) => [player.id, player])),
     [players],
   )
+
+  const currentUser = useMemo<CurrentUser | null>(() => {
+    if (!sessionUsername) return null
+    const key = normalizePlayerName(sessionUsername)
+    const matched = players.find((player) => normalizePlayerName(player.name) === key)
+    if (matched) {
+      return {
+        username: sessionUsername,
+        displayName: matched.name,
+        role: 'player',
+        playerId: matched.id,
+        player: matched,
+      }
+    }
+    // Membership follows the team across seasons: a player who is not in the
+    // current roster (e.g. after creating an empty season) can still manage it.
+    for (const season of state.seasons) {
+      if (season.id === state.activeSeasonId) continue
+      const known = buildPlayers(season.data, season.profiles, season.customPlayers).find(
+        (player) => normalizePlayerName(player.name) === key,
+      )
+      if (known) {
+        return {
+          username: sessionUsername,
+          displayName: known.name,
+          role: 'player',
+          playerId: null,
+          player: null,
+        }
+      }
+    }
+    return {
+      username: sessionUsername,
+      displayName: sessionUsername,
+      role: 'guest',
+      playerId: null,
+      player: null,
+    }
+  }, [players, sessionUsername, state.seasons, state.activeSeasonId])
 
   const fixtures = useMemo(
     () => sortFixtures(activeSeason.fixtures),
@@ -763,6 +850,10 @@ export function TeamProvider({ children }: { children: ReactNode }) {
       state,
       activeSeason,
       activeSeasonId: state.activeSeasonId,
+      currentUser,
+      sessionUsername,
+      login,
+      logout,
       importDataset,
       undoImport,
       setActiveSeason,
@@ -784,6 +875,10 @@ export function TeamProvider({ children }: { children: ReactNode }) {
       fixtures,
       state,
       activeSeason,
+      currentUser,
+      sessionUsername,
+      login,
+      logout,
       importDataset,
       undoImport,
       setActiveSeason,

@@ -9,6 +9,7 @@ import {
   Plus,
   Shield,
   Target,
+  UserRound,
   UsersRound,
 } from 'lucide-react'
 import type { Fixture, PageId } from '../types'
@@ -58,9 +59,10 @@ export function Dashboard({
   onEditFixture,
   onOpenImport,
 }: DashboardProps) {
-  const { data, players, matches, fixtures } = useTeam()
+  const { data, players, matches, fixtures, currentUser, logout } = useTeam()
   const [trendMode, setTrendMode] = useState<PerformanceMode>('monthly')
   const [miniMetric, setMiniMetric] = useState<MiniMetric>('goals')
+  const canEdit = currentUser?.role === 'player'
 
   const summary = useMemo(() => getTeamSummary(matches), [matches])
   const statusCounts = useMemo(() => getStatusCounts(players), [players])
@@ -112,7 +114,7 @@ export function Dashboard({
         <div className="page-heading__copy">
           <Eyebrow>{data.meta.season} 赛季 · 球队总览</Eyebrow>
           <h1>
-            {greetingForHour(hour)}，马帅
+            {greetingForHour(hour)}，{currentUser?.displayName ?? '访客'}
             <span className="heading-dot">.</span>
           </h1>
           <p>
@@ -122,14 +124,16 @@ export function Dashboard({
           </p>
         </div>
         <div className="page-heading__actions">
-          <button
-            type="button"
-            className="btn btn--ghost dashboard-import-btn"
-            onClick={onOpenImport}
-          >
-            <FileSpreadsheet size={17} />
-            导入数据表
-          </button>
+          {canEdit ? (
+            <button
+              type="button"
+              className="btn btn--ghost dashboard-import-btn"
+              onClick={onOpenImport}
+            >
+              <FileSpreadsheet size={17} />
+              导入数据表
+            </button>
+          ) : null}
           <button
             type="button"
             className="btn btn--ghost"
@@ -138,12 +142,122 @@ export function Dashboard({
             数据报告
             <ArrowUpRight size={17} />
           </button>
-          <button type="button" className="btn btn--primary" onClick={onAddFixture}>
-            <Plus size={18} strokeWidth={2.4} />
-            添加赛程
-          </button>
+          {canEdit ? (
+            <button type="button" className="btn btn--primary" onClick={onAddFixture}>
+              <Plus size={18} strokeWidth={2.4} />
+              添加赛程
+            </button>
+          ) : null}
         </div>
       </div>
+
+      {currentUser ? (
+        currentUser.role === 'player' && currentUser.player ? (
+          <section className="my-season card" aria-label="我的赛季">
+            <div className="my-season__person">
+              <Avatar
+                name={currentUser.displayName}
+                seed={currentUser.playerId ?? currentUser.username}
+                size="md"
+              />
+              <div className="my-season__copy">
+                <span className="section-kicker">MY SEASON</span>
+                <h2>
+                  {currentUser.displayName}
+                  <em className="role-chip role-chip--player">球员</em>
+                </h2>
+                <p>
+                  {currentUser.player.number ? `#${currentUser.player.number} · ` : ''}
+                  {currentUser.player.position || '球队成员'} · 这是你 {data.meta.season}{' '}
+                  赛季的个人数据
+                </p>
+              </div>
+            </div>
+            <div className="my-season__stats">
+              <div>
+                <span>进球</span>
+                <strong>{formatNumber(currentUser.player.goals)}</strong>
+              </div>
+              <div>
+                <span>助攻</span>
+                <strong>{formatNumber(currentUser.player.assists)}</strong>
+              </div>
+              <div>
+                <span>参与进球</span>
+                <strong>
+                  {formatNumber(currentUser.player.goals + currentUser.player.assists)}
+                </strong>
+              </div>
+              <div>
+                <span>出勤</span>
+                <strong>{formatNumber(currentUser.player.attendance)}</strong>
+              </div>
+            </div>
+            <button
+              type="button"
+              className="btn btn--ghost btn--sm my-season__action"
+              onClick={() => onOpenPlayer(currentUser.player!.id)}
+            >
+              查看我的档案
+              <ArrowUpRight size={16} />
+            </button>
+          </section>
+        ) : currentUser.role === 'player' ? (
+          <section className="my-season card" aria-label="球员身份">
+            <div className="my-season__person">
+              <Avatar
+                name={currentUser.displayName}
+                seed={currentUser.username}
+                size="md"
+              />
+              <div className="my-season__copy">
+                <span className="section-kicker">PLAYER PROFILE</span>
+                <h2>
+                  {currentUser.displayName}
+                  <em className="role-chip role-chip--player">球员</em>
+                </h2>
+                <p>
+                  你不在 {data.meta.season}{' '}
+                  赛季的当前名单中；可以导入该赛季数据，或到赛季管理切换历史赛季。
+                </p>
+              </div>
+            </div>
+            <button
+              type="button"
+              className="btn btn--ghost btn--sm my-season__action"
+              onClick={logout}
+            >
+              切换用户名
+            </button>
+          </section>
+        ) : (
+          <section className="my-season my-season--guest card" aria-label="游客模式">
+            <div className="my-season__person">
+              <span className="my-season__guest-icon" aria-hidden="true">
+                <UserRound size={22} />
+              </span>
+              <div className="my-season__copy">
+                <span className="section-kicker">GUEST MODE</span>
+                <h2>
+                  {currentUser.displayName}
+                  <em className="role-chip role-chip--guest">游客</em>
+                </h2>
+                <p>
+                  用户名「{currentUser.username}」没有匹配到 {data.meta.season}{' '}
+                  赛季名单，当前以只读方式浏览。
+                </p>
+              </div>
+            </div>
+            <button
+              type="button"
+              className="btn btn--ghost btn--sm my-season__action"
+              onClick={logout}
+            >
+              切换用户名
+            </button>
+          </section>
+        )
+      ) : null}
 
       <section className="hero-card" aria-label="赛季概览">
         <div className="hero-card__pitch" aria-hidden="true">
@@ -176,11 +290,13 @@ export function Dashboard({
               <>
                 {data.meta.season} 赛季等待第一场比赛的记录。
                 <br />
-                导入本赛季的 Excel 数据后，每一场都会写在这里。
+                {canEdit
+                  ? '导入本赛季的 Excel 数据后，每一场都会写在这里。'
+                  : '当前以游客身份只读浏览，等待球员导入本赛季数据。'}
               </>
             )}
           </p>
-          {summary.total === 0 ? (
+          {summary.total === 0 && canEdit ? (
             <button
               type="button"
               className="btn btn--light btn--sm hero-card__import-cta"
@@ -447,12 +563,12 @@ export function Dashboard({
               icon={<CalendarDays size={22} />}
               title="还没有比赛记录"
               description="导入本赛季 Excel 数据后，比赛会自动出现在这里。"
-              action={
+              action={canEdit ? (
                 <button type="button" className="btn btn--ghost btn--sm" onClick={onOpenImport}>
                   <FileSpreadsheet size={15} />
                   导入数据表
                 </button>
-              }
+              ) : undefined}
             />
           )}
         </section>
@@ -472,8 +588,13 @@ export function Dashboard({
               <button
                 type="button"
                 className="next-fixture"
+                disabled={!canEdit}
                 onClick={() => onEditFixture(nextFixture)}
-                aria-label={`编辑对阵 ${nextFixture.opponent} 的赛程`}
+                aria-label={
+                  canEdit
+                    ? `编辑对阵 ${nextFixture.opponent} 的赛程`
+                    : `对阵 ${nextFixture.opponent} 的待开赛赛程`
+                }
               >
                 <div className="next-fixture__date">
                   <span>{Number(nextFixture.date.slice(5, 7))} 月</span>
@@ -492,15 +613,17 @@ export function Dashboard({
                 </div>
               </button>
               {nextFixture.note ? <p className="next-fixture__note">{nextFixture.note}</p> : null}
-              <div className="next-card__actions">
-                <button type="button" className="btn btn--ghost btn--sm" onClick={() => onEditFixture(nextFixture)}>
-                  编辑赛程
-                </button>
-                <button type="button" className="btn btn--primary btn--sm" onClick={onAddFixture}>
-                  <Plus size={16} />
-                  再添一场
-                </button>
-              </div>
+              {canEdit ? (
+                <div className="next-card__actions">
+                  <button type="button" className="btn btn--ghost btn--sm" onClick={() => onEditFixture(nextFixture)}>
+                    编辑赛程
+                  </button>
+                  <button type="button" className="btn btn--primary btn--sm" onClick={onAddFixture}>
+                    <Plus size={16} />
+                    再添一场
+                  </button>
+                </div>
+              ) : null}
             </>
           ) : (
             <div className="next-card__empty">
@@ -509,12 +632,18 @@ export function Dashboard({
                 <i />
                 <i />
               </div>
-              <h3>下一场，等你来约。</h3>
-              <p>把约好的对手和开球时间记下来，赛程会出现在这里。</p>
-              <button type="button" className="btn btn--primary" onClick={onAddFixture}>
-                <Plus size={17} />
-                添加赛程
-              </button>
+              <h3>{canEdit ? '下一场，等你来约。' : '暂无待开赛赛程'}</h3>
+              <p>
+                {canEdit
+                  ? '把约好的对手和开球时间记下来，赛程会出现在这里。'
+                  : '当前以游客身份浏览；使用球员姓名登录后可添加和管理赛程。'}
+              </p>
+              {canEdit ? (
+                <button type="button" className="btn btn--primary" onClick={onAddFixture}>
+                  <Plus size={17} />
+                  添加赛程
+                </button>
+              ) : null}
             </div>
           )}
           {attendanceLeader ? (

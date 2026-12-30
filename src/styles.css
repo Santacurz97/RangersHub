@@ -8972,6 +8972,787 @@ button {
   }
 }
 
+/* ------------------------------ Login & identity ------------------------ */
+
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 8% 10%, rgba(200, 242, 90, 0.18), transparent 26rem),
+    radial-gradient(circle at 95% 95%, rgba(130, 169, 115, 0.18), transparent 30rem),
+    #edf1e8;
+}
+
+.login-page__shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(360px, 0.9fr);
+  width: min(1180px, 100%);
+  min-height: min(790px, calc(100vh - 48px));
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 32px;
+  box-shadow: 0 36px 90px -42px rgba(7, 27, 18, 0.55);
+}
+
+.login-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 34px 40px 26px;
+  overflow: hidden;
+  color: #f5fff1;
+  background:
+    radial-gradient(circle at 88% 4%, rgba(200, 242, 90, 0.2), transparent 25rem),
+    radial-gradient(circle at 0% 105%, rgba(65, 128, 96, 0.3), transparent 38%),
+    linear-gradient(135deg, #081b13 0%, #0e3124 54%, #1a4935 100%);
+  isolation: isolate;
+}
+
+.login-hero__pitch {
+  position: absolute;
+  right: -120px;
+  bottom: -220px;
+  z-index: -1;
+  width: 650px;
+  height: 650px;
+  pointer-events: none;
+  border: 1px solid rgba(212, 240, 161, 0.1);
+  border-radius: 50%;
+  transform: rotate(-14deg);
+}
+
+.login-pitch-circle {
+  position: absolute;
+  inset: 15%;
+  border: 1px solid rgba(212, 240, 161, 0.085);
+  border-radius: 50%;
+}
+
+.login-pitch-line {
+  position: absolute;
+  top: -15%;
+  bottom: -15%;
+  left: 50%;
+  width: 1px;
+  background: rgba(212, 240, 161, 0.08);
+}
+
+.login-pitch-box {
+  position: absolute;
+  top: 31%;
+  right: 8%;
+  width: 26%;
+  height: 38%;
+  border: 1px solid rgba(212, 240, 161, 0.08);
+  border-radius: 20px;
+}
+
+.login-hero__ghost {
+  position: absolute;
+  right: 15px;
+  bottom: -55px;
+  z-index: -1;
+  font-family: var(--font-display);
+  font-size: 305px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.08em;
+  color: rgba(255, 255, 255, 0.035);
+  user-select: none;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.login-brand .brand-mark {
+  width: 45px;
+  height: 45px;
+}
+
+.login-brand__copy strong {
+  font-size: 16.5px;
+}
+
+.login-brand__copy span {
+  font-size: 10.5px;
+}
+
+.login-hero__copy {
+  margin-top: clamp(64px, 11vh, 108px);
+}
+
+.login-hero__overline {
+  display: block;
+  margin-bottom: 15px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--lime);
+}
+
+.login-hero__copy h1 {
+  margin: 0;
+  font-size: clamp(38px, 4.2vw, 56px);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.045em;
+  color: #f9fff4;
+}
+
+.login-hero__copy h1 em {
+  font-style: normal;
+  color: var(--lime);
+}
+
+.login-hero__copy p {
+  margin: 18px 0 0;
+  font-size: 12.5px;
+  line-height: 1.9;
+  color: rgba(231, 245, 231, 0.64);
+}
+
+.login-hero__stats {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.2vw, 25px);
+  flex-wrap: wrap;
+  padding-top: 20px;
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.login-hero__stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.login-hero__stats span {
+  font-size: 9.5px;
+  color: rgba(232, 245, 232, 0.48);
+}
+
+.login-hero__stats strong {
+  font-family: var(--font-display);
+  font-size: 35px;
+  font-weight: 700;
+  line-height: 0.95;
+  color: #f5fff0;
+}
+
+.login-hero__stats > div:first-child strong {
+  color: var(--lime);
+}
+
+.login-hero__stats small {
+  font-size: 9px;
+  color: rgba(232, 245, 232, 0.42);
+}
+
+.login-hero__stats > i {
+  width: 1px;
+  height: 31px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.login-hero__footer {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 19px 0 0;
+  font-family: var(--font-display);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: rgba(231, 245, 231, 0.32);
+}
+
+.login-hero__footer span:last-child {
+  margin-left: auto;
+  font-family: var(--font-body);
+  font-size: 9.5px;
+  letter-spacing: 0.03em;
+}
+
+.login-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 34px clamp(26px, 4vw, 54px) 24px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(215, 240, 170, 0.2), transparent 22rem),
+    #fff;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 388px;
+}
+
+.login-card__mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 18px;
+  color: var(--lime);
+  background: var(--forest-900);
+  border-radius: 14px;
+  box-shadow: 0 14px 24px -15px rgba(11, 34, 25, 0.7);
+}
+
+.login-card .section-kicker {
+  margin-bottom: 8px;
+  color: #7a8e77;
+}
+
+.login-card h2 {
+  margin: 0;
+  font-size: 29px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+
+.login-card__lead {
+  margin: 8px 0 22px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.login-field .field__label {
+  font-size: 11.5px;
+}
+
+.login-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 51px;
+  padding: 0 14px;
+  color: var(--muted-2);
+  background: #f7faf4;
+  border: 1px solid #dce7d4;
+  border-radius: 14px;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s,
+    color 0.2s;
+}
+
+.login-input:focus-within {
+  color: #5b7928;
+  background: #fff;
+  border-color: #9fba6a;
+  box-shadow: 0 0 0 4px rgba(160, 195, 95, 0.16);
+}
+
+.login-input.has-error {
+  background: #fffafa;
+  border-color: #e3a6a0;
+}
+
+.login-input input {
+  flex: 1;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 650;
+  background: transparent;
+  border: 0;
+  outline: none;
+}
+
+.login-input input::placeholder {
+  font-weight: 500;
+  color: #99a89e;
+}
+
+.login-field__hint {
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--muted-2);
+}
+
+.login-submit {
+  width: 100%;
+  height: 48px;
+  margin-top: 17px;
+  font-size: 13px;
+  border-radius: 14px;
+}
+
+.login-roles {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 16px;
+  margin-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.login-role {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.login-role__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+}
+
+.login-role__icon--player {
+  color: #56761f;
+  background: var(--lime-soft);
+}
+
+.login-role__icon--guest {
+  color: #4974bd;
+  background: var(--blue-soft);
+}
+
+.login-role > div {
+  min-width: 0;
+}
+
+.login-role strong {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 750;
+  color: var(--ink-2);
+}
+
+.login-role strong em {
+  padding: 2px 5px;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 700;
+  color: #758579;
+  background: #f0f4ed;
+  border-radius: 5px;
+}
+
+.login-role p {
+  margin: 3px 0 0;
+  font-size: 10px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.login-security {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 10px 11px;
+  margin-top: 16px;
+  font-size: 9.5px;
+  line-height: 1.7;
+  color: var(--muted);
+  background: #f6f8f3;
+  border: 1px solid #e9eee3;
+  border-radius: 12px;
+}
+
+.login-security svg {
+  flex: none;
+  margin-top: 2px;
+  color: #7b905e;
+}
+
+.login-security p {
+  margin: 0;
+}
+
+.login-panel__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 388px;
+  margin: 22px 0 0;
+  font-size: 9.5px;
+  color: var(--muted-2);
+}
+
+/* ----------------------------- Account / identity ----------------------- */
+
+.my-season {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 15px;
+  margin-bottom: 17px;
+  background: linear-gradient(100deg, #fcfff7 0%, #f2f9e8 100%);
+  border-color: #dbe8ce;
+  border-radius: 20px;
+}
+
+.my-season__person {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 11px;
+  min-width: 0;
+}
+
+.my-season__copy {
+  min-width: 0;
+}
+
+.my-season__copy .section-kicker {
+  font-size: 10px;
+  color: #7e9276;
+}
+
+.my-season__copy h2 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 1px 0 0;
+  overflow: hidden;
+  font-size: 16px;
+  font-weight: 780;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.my-season__copy p {
+  margin: 3px 0 0;
+  overflow: hidden;
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.role-chip {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 18px;
+  padding: 0 6px;
+  font-size: 8.5px;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border-radius: 5px;
+}
+
+.role-chip--player {
+  color: #55751e;
+  background: #e6f2cd;
+}
+
+.role-chip--guest {
+  color: #48699b;
+  background: #e7effb;
+}
+
+.my-season__stats {
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+
+.my-season__stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 63px;
+  padding: 0 15px;
+  border-left: 1px solid #dfead5;
+}
+
+.my-season__stats > div:first-child {
+  border-left: 0;
+}
+
+.my-season__stats span {
+  font-size: 9px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.my-season__stats strong {
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 0.95;
+  color: var(--ink);
+}
+
+.my-season__action {
+  flex: none;
+}
+
+.my-season--guest {
+  background: linear-gradient(100deg, #fbfcfe 0%, #f2f6fb 100%);
+  border-color: #dfe8f1;
+}
+
+.my-season--guest .section-kicker {
+  color: #8195aa;
+}
+
+.my-season__guest-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  color: #5476b0;
+  background: #e8f0fb;
+  border-radius: 50%;
+}
+
+.sidebar__logout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 29px;
+  height: 29px;
+  margin-left: auto;
+  color: rgba(227, 243, 227, 0.48);
+  border-radius: 9px;
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+
+.sidebar__logout:hover {
+  color: var(--lime);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.player-card.is-me {
+  background: linear-gradient(160deg, #fff 48%, #f4fae9 100%);
+  border-color: #a9c877;
+  box-shadow:
+    0 0 0 2px rgba(174, 214, 102, 0.25),
+    var(--shadow-sm);
+}
+
+.player-card.is-me:hover {
+  border-color: #8fb45e;
+}
+
+.player-card__name em.player-card__me {
+  color: var(--forest-950);
+  background: var(--lime);
+}
+
+.settings-readonly {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 28px;
+  padding: 0 9px;
+  font-size: 9.5px;
+  font-weight: 650;
+  color: #5f7895;
+  white-space: nowrap;
+  background: #edf3fa;
+  border-radius: 8px;
+}
+
+.season-guest-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 12px 13px;
+  font-size: 10.5px;
+  line-height: 1.7;
+  color: var(--muted);
+  background: #f7f9f6;
+  border: 1px solid #e1e9dd;
+  border-radius: 14px;
+}
+
+.season-guest-note svg {
+  flex: none;
+  margin-top: 2px;
+  color: #849887;
+}
+
+.season-guest-note p {
+  margin: 0;
+}
+
+.fixture-card:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.fixture-card:disabled:hover {
+  background: #f8fbf4;
+  border-color: #e1ebd3;
+}
+
+.next-fixture:disabled {
+  cursor: default;
+}
+
+.next-fixture:disabled:hover {
+  background: rgba(255, 255, 255, 0.82);
+  border-color: rgba(221, 233, 207, 0.95);
+  box-shadow: none;
+}
+
+@media (max-width: 900px) {
+  .login-page {
+    align-items: flex-start;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .login-page__shell {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    min-height: 100vh;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .login-hero {
+    min-height: 0;
+    padding: 25px 24px 22px;
+  }
+
+  .login-hero__copy {
+    margin-top: 34px;
+  }
+
+  .login-hero__copy h1 {
+    font-size: clamp(31px, 8.5vw, 40px);
+  }
+
+  .login-hero__copy p br {
+    display: none;
+  }
+
+  .login-hero__copy p {
+    margin-top: 12px;
+    font-size: 11.5px;
+    line-height: 1.8;
+  }
+
+  .login-hero__stats {
+    gap: 15px;
+    padding-top: 15px;
+    margin-top: 20px;
+  }
+
+  .login-hero__stats strong {
+    font-size: 29px;
+  }
+
+  .login-hero__stats > i {
+    display: none;
+  }
+
+  .login-hero__footer {
+    display: none;
+  }
+
+  .login-hero__ghost {
+    right: 0;
+    bottom: -34px;
+    font-size: 215px;
+  }
+
+  .login-panel {
+    align-items: flex-start;
+    padding: 25px 22px 23px;
+  }
+
+  .login-card {
+    max-width: none;
+  }
+
+  .login-card__mark {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 14px;
+  }
+
+  .login-card h2 {
+    font-size: 25px;
+  }
+
+  .login-card__lead {
+    margin-bottom: 18px;
+  }
+
+  .login-panel__footer {
+    max-width: none;
+    margin-top: 17px;
+  }
+}
+
+@media (max-width: 720px) {
+  .my-season {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 11px 12px;
+  }
+
+  .my-season__person {
+    flex-basis: 100%;
+  }
+
+  .my-season__copy p {
+    white-space: normal;
+  }
+
+  .my-season__stats {
+    flex: 1;
+    flex-wrap: wrap;
+    row-gap: 9px;
+  }
+
+  .my-season__stats > div {
+    flex: 1;
+    min-width: 54px;
+    padding: 0 11px;
+  }
+
+  .my-season__stats > div:first-child {
+    padding-left: 0;
+  }
+
+  .my-season__action {
+    flex: 1;
+  }
+}
+
 @keyframes spin {
   to {
     transform: rotate(360deg);

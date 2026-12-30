@@ -51,7 +51,9 @@ function seasonPlayerCount(season: SeasonRecord): number {
 }
 
 export function SeasonModal({ open, onClose, onOpenImport }: SeasonModalProps) {
-  const { state, data, players, activeSeason, setActiveSeason, createSeason } = useTeam()
+  const { state, data, players, activeSeason, setActiveSeason, createSeason, currentUser } =
+    useTeam()
+  const canEdit = currentUser?.role === 'player'
   const [newSeasonYear, setNewSeasonYear] = useState('')
   const [carryRoster, setCarryRoster] = useState(true)
   const [error, setError] = useState('')
@@ -114,10 +116,12 @@ export function SeasonModal({ open, onClose, onOpenImport }: SeasonModalProps) {
               </p>
             ) : null}
           </div>
-          <button type="button" className="btn btn--primary btn--sm" onClick={onOpenImport}>
-            <Upload size={16} />
-            导入 Excel
-          </button>
+          {canEdit ? (
+            <button type="button" className="btn btn--primary btn--sm" onClick={onOpenImport}>
+              <Upload size={16} />
+              导入 Excel
+            </button>
+          ) : null}
         </section>
 
         <section className="season-section">
@@ -173,7 +177,9 @@ export function SeasonModal({ open, onClose, onOpenImport }: SeasonModalProps) {
           </div>
         </section>
 
-        <form className="season-create" onSubmit={handleCreate}>
+        {canEdit ? (
+          <>
+          <form className="season-create" onSubmit={handleCreate}>
           <div className="season-create__head">
             <span className="season-create__icon">
               <Plus size={18} />
@@ -233,14 +239,23 @@ export function SeasonModal({ open, onClose, onOpenImport }: SeasonModalProps) {
               {error}
             </p>
           ) : null}
-        </form>
+          </form>
 
-        <div className="season-footer">
-          <FileSpreadsheet size={15} />
-          <span>
-            已经准备好下一年度的 Excel？直接导入即可：网页会按比赛日期自动识别年份并新建赛季，当前赛季不会被覆盖。
-          </span>
-        </div>
+          <div className="season-footer">
+            <FileSpreadsheet size={15} />
+            <span>
+              已经准备好下一年度的 Excel？直接导入即可：网页会按比赛日期自动识别年份并新建赛季，当前赛季不会被覆盖。
+            </span>
+          </div>
+          </>
+        ) : (
+          <div className="season-guest-note">
+            <UsersRound size={18} />
+            <p>
+              当前为游客只读模式，可以查看和切换历史赛季；导入下一年度数据、新建赛季与沿用阵容需要使用球队名单中的姓名登录。
+            </p>
+          </div>
+        )}
       </div>
     </Modal>
   )

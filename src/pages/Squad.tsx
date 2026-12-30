@@ -28,7 +28,7 @@ const SORT_LABEL: Record<SquadSort, string> = {
 }
 
 export function Squad({ onOpenPlayer, onAddPlayer }: SquadProps) {
-  const { players, data } = useTeam()
+  const { players, data, currentUser } = useTeam()
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState<SquadFilter>('all')
   const [sort, setSort] = useState<SquadSort>('overall')
@@ -94,12 +94,14 @@ export function Squad({ onOpenPlayer, onAddPlayer }: SquadProps) {
             {data.meta.season} 赛季注册名单。可随时更新每位队员的号码、位置与出战状态。
           </p>
         </div>
-        <div className="page-heading__actions">
-          <button type="button" className="btn btn--primary" onClick={onAddPlayer}>
-            <Plus size={18} strokeWidth={2.4} />
-            添加队员
-          </button>
-        </div>
+        {currentUser?.role === 'player' ? (
+          <div className="page-heading__actions">
+            <button type="button" className="btn btn--primary" onClick={onAddPlayer}>
+              <Plus size={18} strokeWidth={2.4} />
+              添加队员
+            </button>
+          </div>
+        ) : null}
       </div>
 
       <section className="roster-strip" aria-label="阵容概览">
@@ -210,7 +212,9 @@ export function Squad({ onOpenPlayer, onAddPlayer }: SquadProps) {
           {filteredPlayers.map((player) => (
             <button
               type="button"
-              className="player-card"
+              className={`player-card ${
+                currentUser?.playerId === player.id ? 'is-me' : ''
+              }`}
               key={player.id}
               onClick={() => onOpenPlayer(player.id)}
               aria-label={`查看${player.name}的球员资料`}
@@ -227,6 +231,9 @@ export function Squad({ onOpenPlayer, onAddPlayer }: SquadProps) {
               </span>
               <span className="player-card__name">
                 <strong>{player.name}</strong>
+                {currentUser?.playerId === player.id ? (
+                  <em className="player-card__me">我</em>
+                ) : null}
                 {player.custom ? <em>新加入</em> : null}
               </span>
               <span className="player-card__meta">
@@ -266,12 +273,12 @@ export function Squad({ onOpenPlayer, onAddPlayer }: SquadProps) {
               icon={<UsersRound size={26} />}
               title={`${data.meta.season} 赛季还没有队员`}
               description="可以点击「添加队员」开始建立名单；如果是从上一年新建的赛季，也可以在赛季管理里选择沿用上赛季阵容。"
-              action={
+              action={currentUser?.role === 'player' ? (
                 <button type="button" className="btn btn--primary" onClick={onAddPlayer}>
                   <Plus size={17} />
                   添加队员
                 </button>
-              }
+              ) : undefined}
             />
           ) : (
             <EmptyState

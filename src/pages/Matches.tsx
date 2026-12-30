@@ -48,10 +48,11 @@ export function Matches({
   onEditFixture,
   onOpenImport,
 }: MatchesProps) {
-  const { data, matches, fixtures } = useTeam()
+  const { data, matches, fixtures, currentUser } = useTeam()
   const [query, setQuery] = useState('')
   const [resultFilter, setResultFilter] = useState<ResultFilter>('all')
   const [page, setPage] = useState(0)
+  const canEdit = currentUser?.role === 'player'
 
   const summary = useMemo(() => getTeamSummary(matches), [matches])
   const counts = useMemo(
@@ -108,12 +109,14 @@ export function Matches({
               : `${data.meta.season} 赛季还没有比赛记录，导入数据表后即可看到每一场比分。`}
           </p>
         </div>
-        <div className="page-heading__actions">
-          <button type="button" className="btn btn--primary" onClick={onAddFixture}>
-            <Plus size={18} strokeWidth={2.4} />
-            添加赛程
-          </button>
-        </div>
+        {canEdit ? (
+          <div className="page-heading__actions">
+            <button type="button" className="btn btn--primary" onClick={onAddFixture}>
+              <Plus size={18} strokeWidth={2.4} />
+              添加赛程
+            </button>
+          </div>
+        ) : null}
       </div>
 
       <section className="card upcoming-panel">
@@ -131,8 +134,13 @@ export function Matches({
                 type="button"
                 className="fixture-card"
                 key={fixture.id}
+                disabled={!canEdit}
                 onClick={() => onEditFixture(fixture)}
-                aria-label={`编辑对阵 ${fixture.opponent} 的赛程`}
+                aria-label={
+                  canEdit
+                    ? `编辑对阵 ${fixture.opponent} 的赛程`
+                    : `对阵 ${fixture.opponent} 的待开赛赛程`
+                }
               >
                 <span className="fixture-card__date">
                   <small>{Number(fixture.date.slice(5, 7))} 月</small>
@@ -153,9 +161,11 @@ export function Matches({
                     {fixture.format ? ` · ${fixture.format}` : ''}
                   </small>
                 </span>
-                <span className="fixture-card__edit">
-                  <Pencil size={16} />
-                </span>
+                {canEdit ? (
+                  <span className="fixture-card__edit">
+                    <Pencil size={16} />
+                  </span>
+                ) : null}
               </button>
             ))}
           </div>
@@ -165,13 +175,19 @@ export function Matches({
               <CalendarPlus size={22} />
             </span>
             <div>
-              <strong>下一场，等你来约。</strong>
-              <p>把约好的对手和开球时间记下来，赛程会出现在这里以及赛季总览。</p>
+              <strong>{canEdit ? '下一场，等你来约。' : '暂无待开赛赛程'}</strong>
+              <p>
+                {canEdit
+                  ? '把约好的对手和开球时间记下来，赛程会出现在这里以及赛季总览。'
+                  : '当前以游客身份只读浏览；使用球员姓名登录后可添加和管理赛程。'}
+              </p>
             </div>
-            <button type="button" className="btn btn--ghost btn--sm" onClick={onAddFixture}>
-              <Plus size={16} />
-              添加赛程
-            </button>
+            {canEdit ? (
+              <button type="button" className="btn btn--ghost btn--sm" onClick={onAddFixture}>
+                <Plus size={16} />
+                添加赛程
+              </button>
+            ) : null}
           </div>
         )}
       </section>
@@ -326,12 +342,12 @@ export function Matches({
             icon={<FileSpreadsheet size={26} />}
             title={`${data.meta.season} 赛季还没有比赛记录`}
             description="导入本赛季的 Excel 数据表后，比赛、比分、进球与出勤会自动整理到这里。"
-            action={
+            action={canEdit ? (
               <button type="button" className="btn btn--primary" onClick={onOpenImport}>
                 <FileSpreadsheet size={16} />
                 导入数据表
               </button>
-            }
+            ) : undefined}
           />
         ) : (
           <EmptyState

@@ -82,6 +82,15 @@ async function settle(page, ms = 460) {
   await page.waitForTimeout(ms)
 }
 
+async function signIn(page, username) {
+  const loginPage = page.locator('.login-page')
+  await loginPage.waitFor()
+  await page.getByLabel('用户名').fill(username)
+  await page.locator('.login-submit').click()
+  await loginPage.waitFor({ state: 'detached' })
+  await settle(page, 220)
+}
+
 try {
   if (!externalBase) {
     server = spawn(process.execPath, [path.join(root, 'start.mjs')], {
@@ -104,6 +113,14 @@ try {
 
   await page.goto(base, { waitUntil: 'networkidle' })
   await settle(page)
+  // The gate is username-only: an empty submit is rejected, a roster name is a player.
+  assert.equal(await page.locator('.login-page').isVisible(), true)
+  await page.locator('.login-submit').click()
+  await page.locator('.field__error').waitFor()
+  assert.match(await page.locator('.field__error').innerText(), /请输入你的名字/)
+  await signIn(page, '马帅')
+  assert.match(await page.locator('.sidebar__user').innerText(), /马帅[\s\S]*球员/)
+  assert.match(await page.locator('.my-season').innerText(), /马帅[\s\S]*球员/)
   assert.match(await page.locator('h1').innerText(), /马帅/)
   assert.equal(await page.locator('.hero-card .win-ring__label strong').innerText(), '68%')
   assert.equal(await page.locator('.kpi-card').count(), 4)
@@ -142,6 +159,8 @@ try {
   assert.equal(await page.locator('.player-card').count(), 1)
   await page.locator('.squad-toolbar .segmented__item').filter({ hasText: '全部' }).click()
   assert.equal(await page.locator('.player-card').count(), 39)
+  assert.equal(await page.locator('.player-card.is-me').count(), 1)
+  assert.match(await page.locator('.player-card.is-me').innerText(), /马帅/)
 
   // Add, persist and remove a custom player
   await page.getByRole('button', { name: '添加队员' }).click()
@@ -450,7 +469,7 @@ try {
   assert.match(await seasonDialog.locator('.season-list').innerText(), /2026/)
   await seasonDialog
     .locator('.season-row')
-    .filter({ hasText: '2026' })
+    .filter({ has: page.locator('.season-row__year', { hasText: '2026' }) })
     .getByRole('button', { name: /切换/ })
     .click()
   await seasonDialog.waitFor({ state: 'detached' })
@@ -556,6 +575,87 @@ try {
   )
   assert.equal(persisted.version, 2)
   assert.equal(persisted.seasons.length, 3)
+  assert.match(await page.locator('.sidebar__user').innerText(), /马帅[\s\S]*球员/)
+
+  // Creating a roster-less season must not lock the player out of importing data into it.
+  await page.locator('.season-card').click()
+  seasonDialog = page.getByRole('dialog', { name: '赛季管理' })
+  await seasonDialog.waitFor()
+  await settle(page, 300)
+  await seasonDialog.locator('.season-year-field input').fill('2029')
+  await seasonDialog.locator('.season-carry').click()
+  await seasonDialog.locator('.season-create__submit').click()
+  await seasonDialog.waitFor({ state: 'detached' })
+  await settle(page, 520)
+  assert.match(await page.locator('.season-card').innerText(), /2029 赛季/)
+  assert.match(await page.locator('.sidebar__user').innerText(), /马帅[\s\S]*球员/)
+  await nav('赛季总览').click()
+  await settle(page, 520)
+  assert.match(await page.locator('.my-season').innerText(), /球员[\s\S]*不在 2029/)
+  assert.equal(await page.locator('.dashboard-import-btn').count(), 1)
+  await page.locator('.season-card').click()
+  seasonDialog = page.getByRole('dialog', { name: '赛季管理' })
+  await seasonDialog.waitFor()
+  await settle(page, 300)
+  await seasonDialog
+    .locator('.season-row')
+    .filter({ has: page.locator('.season-row__year', { hasText: '2027' }) })
+    .getByRole('button', { name: /切换/ })
+    .click()
+  await seasonDialog.waitFor({ state: 'detached' })
+  await settle(page, 520)
+  assert.match(await page.locator('.season-card').innerText(), /2027 赛季/)
+
+  // A username that is not in the current roster becomes a read-only guest.
+  await page.locator('.sidebar__logout').click()
+  await page.locator('.login-page').waitFor()
+  assert.equal(await page.evaluate(() => localStorage.getItem('wanderers-fc-session-v1')), null)
+  await signIn(page, '访客小明')
+  assert.match(await page.locator('.sidebar__user').innerText(), /访客小明[\s\S]*游客/)
+  await nav('赛季总览').click()
+  await settle(page, 520)
+  assert.match(await page.locator('h1').innerText(), /访客小明/)
+  assert.match(await page.locator('.my-season--guest').innerText(), /游客[\s\S]*只读/)
+  assert.equal(await page.locator('.dashboard-import-btn').count(), 0)
+  assert.equal(await page.getByRole('button', { name: '添加赛程' }).count(), 0)
+  await nav('球队阵容').click()
+  await settle(page)
+  assert.equal(await page.getByRole('button', { name: '添加队员' }).count(), 0)
+  assert.equal(await page.locator('.player-card.is-me').count(), 0)
+  await page.locator('.player-card').first().click()
+  await page.locator('.player-drawer').waitFor()
+  await settle(page)
+  assert.equal(await page.locator('.player-drawer__edit').count(), 0)
+  await page.locator('.drawer__close').click()
+  await page.locator('.drawer').waitFor({ state: 'detached' })
+  await page.locator('.sidebar__settings').click()
+  let guestSettings = page.getByRole('dialog', { name: '数据与设置' })
+  await guestSettings.waitFor()
+  await settle(page, 300)
+  assert.equal(await guestSettings.locator('.settings-readonly').isVisible(), true)
+  assert.equal(await guestSettings.getByRole('button', { name: '导入数据表' }).count(), 0)
+  assert.equal(await guestSettings.getByRole('button', { name: '恢复初始数据' }).count(), 0)
+  await guestSettings.locator('.modal__head .icon-btn').click()
+  await guestSettings.waitFor({ state: 'detached' })
+  await page.locator('.season-card').click()
+  seasonDialog = page.getByRole('dialog', { name: '赛季管理' })
+  await seasonDialog.waitFor()
+  await settle(page, 300)
+  assert.equal(await seasonDialog.locator('.season-create').count(), 0)
+  assert.equal(await seasonDialog.locator('.season-current .btn').count(), 0)
+  assert.equal(await seasonDialog.locator('.season-guest-note').isVisible(), true)
+  await seasonDialog
+    .locator('.season-row')
+    .filter({ has: page.locator('.season-row__year', { hasText: '2026' }) })
+    .getByRole('button', { name: /切换/ })
+    .click()
+  await seasonDialog.waitFor({ state: 'detached' })
+  await settle(page)
+  assert.match(await page.locator('.season-card').innerText(), /2026 赛季/)
+  await page.reload({ waitUntil: 'networkidle' })
+  await settle(page)
+  assert.equal(await page.locator('.login-page').count(), 0)
+  assert.match(await page.locator('.sidebar__user').innerText(), /访客小明[\s\S]*游客/)
 
   await context.close()
 
@@ -564,6 +664,13 @@ try {
   const mobile = mobilePass.page
   await mobile.goto(base, { waitUntil: 'networkidle' })
   await settle(mobile)
+  assert.equal(await mobile.locator('.login-page').isVisible(), true)
+  const loginWidths = await mobile.evaluate(() => ({
+    scroll: document.documentElement.scrollWidth,
+    client: document.documentElement.clientWidth,
+  }))
+  assert.equal(loginWidths.scroll, loginWidths.client, '手机端登录页不应出现横向溢出')
+  await signIn(mobile, '马帅')
   assert.equal(await mobile.locator('.topbar__menu').isVisible(), true)
   await mobile.locator('.topbar__menu').click()
   await mobile.locator('.sidebar.is-open').waitFor()
@@ -636,7 +743,8 @@ try {
   console.log('✓ 交互：球员资料、搜索、筛选、导出、赛程与本地备份均通过')
   console.log('✓ Excel 导入：错误提示、预览校验、覆盖更新、刷新持久化、资料保留与撤销均通过')
   console.log('✓ 多赛季：赛季管理、2027 导入自动归档、跨赛季切换、资料隔离、沿用阵容与空白赛季均通过')
-  console.log('✓ 移动端：导航、导入/赛季弹窗、图表与表格适配、无横向溢出均通过')
+  console.log('✓ 登录与身份：空名校验、球员识别、我的赛季、游客只读、退出切换与刷新持久化均通过')
+  console.log('✓ 移动端：登录页、导航、导入/赛季弹窗、图表与表格适配、无横向溢出均通过')
   console.log('E2E VERIFICATION PASSED')
 } finally {
   if (browser) await browser.close()

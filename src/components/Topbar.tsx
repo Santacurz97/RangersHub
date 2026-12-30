@@ -37,7 +37,7 @@ export function Topbar({
   onOpenSearch,
   onOpenSettings,
 }: TopbarProps) {
-  const { data, players } = useTeam()
+  const { data, players, currentUser } = useTeam()
   const [notificationsOpen, setNotificationsOpen] = useState(false)
   const [allRead, setAllRead] = useState(false)
   const popoverRef = useRef<HTMLDivElement>(null)
@@ -210,7 +210,11 @@ export function Topbar({
           }}
           aria-label="打开数据与设置"
         >
-          <Avatar name="马帅" seed="manager" size="sm" />
+          <Avatar
+            name={currentUser?.displayName ?? '访客'}
+            seed={currentUser?.playerId ?? currentUser?.username ?? 'guest'}
+            size="sm"
+          />
         </button>
       </div>
     </header>

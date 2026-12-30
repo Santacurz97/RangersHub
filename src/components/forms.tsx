@@ -531,9 +531,10 @@ export function SettingsModal({
   onClose: () => void
   onOpenImport: () => void
 }) {
-  const { data, state, activeSeason, resetAll, exportBackup, undoImport } = useTeam()
+  const { data, state, activeSeason, resetAll, exportBackup, undoImport, currentUser } = useTeam()
   const [confirmReset, setConfirmReset] = useState(false)
   const [confirmUndo, setConfirmUndo] = useState(false)
+  const canEdit = currentUser?.role === 'player'
 
   useEffect(() => {
     if (open) {
@@ -624,32 +625,42 @@ export function SettingsModal({
                 {state.seasons.length} 个赛季
               </small>
             </div>
-            <button type="button" className="btn btn--primary btn--sm" onClick={onOpenImport}>
-              <Upload size={16} />
-              导入数据表
-            </button>
-          </div>
-          {backup ? (
-            <div className="settings-backup">
-              <div>
-                <History size={15} />
-                <span>
-                  导入前已自动备份：<strong>{backup.sourceLabel}</strong>
-                  {backupSavedLabel ? ` · ${backupSavedLabel}` : ''}
-                </span>
-              </div>
-              <button
-                type="button"
-                className="btn btn--ghost btn--sm settings-undo-trigger"
-                onClick={() => setConfirmUndo(true)}
-              >
-                <Undo2 size={15} />
-                撤销上次导入
+            {canEdit ? (
+              <button type="button" className="btn btn--primary btn--sm" onClick={onOpenImport}>
+                <Upload size={16} />
+                导入数据表
               </button>
-            </div>
+            ) : (
+              <span className="settings-readonly">游客只读 · 球员可导入</span>
+            )}
+          </div>
+          {canEdit ? (
+            backup ? (
+              <div className="settings-backup">
+                <div>
+                  <History size={15} />
+                  <span>
+                    导入前已自动备份：<strong>{backup.sourceLabel}</strong>
+                    {backupSavedLabel ? ` · ${backupSavedLabel}` : ''}
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  className="btn btn--ghost btn--sm settings-undo-trigger"
+                  onClick={() => setConfirmUndo(true)}
+                >
+                  <Undo2 size={15} />
+                  撤销上次导入
+                </button>
+              </div>
+            ) : (
+              <p className="settings-import-hint">
+                每次导入前都会自动备份当前完整状态，可在导入后撤销。
+              </p>
+            )
           ) : (
             <p className="settings-import-hint">
-              每次导入前都会自动备份当前完整状态，可在导入后撤销。
+              当前为游客只读模式，只有使用球队名单中的姓名登录后才能导入或撤销数据。
             </p>
           )}
         </div>
@@ -702,18 +713,20 @@ export function SettingsModal({
               <Download size={17} />
               导出本地备份
             </button>
-            <button
-              type="button"
-              className="btn btn--ghost settings-reset-trigger"
-              onClick={() => setConfirmReset(true)}
-            >
-              <RotateCcw size={17} />
-              恢复初始数据
-            </button>
+            {canEdit ? (
+              <button
+                type="button"
+                className="btn btn--ghost settings-reset-trigger"
+                onClick={() => setConfirmReset(true)}
+              >
+                <RotateCcw size={17} />
+                恢复初始数据
+              </button>
+            ) : null}
           </div>
         </div>
 
-        {confirmUndo && backup ? (
+        {canEdit && confirmUndo && backup ? (
           <div className="delete-confirm" role="alert">
             <TriangleAlert size={18} />
             <div>
@@ -746,7 +759,7 @@ export function SettingsModal({
           </div>
         ) : null}
 
-        {confirmReset ? (
+        {canEdit && confirmReset ? (
           <div className="delete-confirm" role="alert">
             <TriangleAlert size={18} />
             <div>

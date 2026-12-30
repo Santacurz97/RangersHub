@@ -81,6 +81,14 @@ export interface Player extends RawPlayer {
   createdAt?: string
 }
 
+export interface CurrentUser {
+  username: string
+  displayName: string
+  role: 'player' | 'guest'
+  playerId: string | null
+  player: Player | null
+}
+
 export interface CustomPlayerRecord {
   id: string
   createdAt: string

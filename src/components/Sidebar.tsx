@@ -4,6 +4,7 @@ import {
   ChevronDown,
   ClipboardCheck,
   LayoutDashboard,
+  LogOut,
   Settings,
   UsersRound,
   X,
@@ -37,7 +38,7 @@ export function Sidebar({
   onOpenSettings,
   onOpenSeasons,
 }: SidebarProps) {
-  const { players, data } = useTeam()
+  const { players, data, currentUser, logout } = useTeam()
   const navItems: NavItem[] = [
     { id: 'dashboard', label: '赛季总览', icon: LayoutDashboard },
     { id: 'squad', label: '球队阵容', icon: UsersRound, hint: String(players.length) },
@@ -137,16 +138,32 @@ export function Sidebar({
         <span>数据与设置</span>
       </button>
 
-      <div className="sidebar__user">
-        <Avatar name="马帅" seed="manager" size="sm" />
-        <div>
-          <strong>马帅</strong>
-          <span>球队管理员</span>
+      {currentUser ? (
+        <div className="sidebar__user">
+          <Avatar
+            name={currentUser.displayName}
+            seed={currentUser.playerId ?? currentUser.username}
+            size="sm"
+          />
+          <div>
+            <strong>{currentUser.displayName}</strong>
+            <span>
+              {currentUser.role === 'player'
+                ? `球员${currentUser.player?.number ? ` · ${currentUser.player.number} 号` : ''}`
+                : '游客 · 只读浏览'}
+            </span>
+          </div>
+          <button
+            type="button"
+            className="sidebar__logout"
+            onClick={logout}
+            aria-label="退出登录并切换用户"
+            title="退出登录 / 切换用户"
+          >
+            <LogOut size={15} />
+          </button>
         </div>
-        <span className="sidebar__user-mark" aria-hidden="true">
-          领队
-        </span>
-      </div>
+      ) : null}
     </aside>
   )
 }

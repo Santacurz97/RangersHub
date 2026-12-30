@@ -19,6 +19,7 @@ import { Squad } from './pages/Squad'
 import { Matches } from './pages/Matches'
 import { Stats } from './pages/Stats'
 import { Attendance } from './pages/Attendance'
+import { LoginPage } from './pages/LoginPage'
 
 function pageFromHash(): PageId {
   const value = window.location.hash.replace(/^#\/?/, '')
@@ -35,7 +36,7 @@ interface FixtureFormState {
 }
 
 export default function App() {
-  const { data, playersById, matches, fixtures, state } = useTeam()
+  const { data, playersById, matches, fixtures, state, currentUser } = useTeam()
   const [page, setPage] = useState<PageId>(pageFromHash)
   const [sidebarOpen, setSidebarOpen] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
@@ -70,6 +71,7 @@ export default function App() {
   }, [matches, selectedMatchId])
 
   useEffect(() => {
+    if (!currentUser) return
     const handleKeyDown = (event: KeyboardEvent) => {
       if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
         event.preventDefault()
@@ -79,7 +81,9 @@ export default function App() {
     }
     window.addEventListener('keydown', handleKeyDown)
     return () => window.removeEventListener('keydown', handleKeyDown)
-  }, [])
+  }, [currentUser])
+
+  if (!currentUser) return <LoginPage />
 
   const navigate = (next: PageId) => {
     setSidebarOpen(false)

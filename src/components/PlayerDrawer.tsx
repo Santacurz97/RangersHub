@@ -27,7 +27,7 @@ export function PlayerDrawer({
   onEdit,
   onOpenMatch,
 }: PlayerDrawerProps) {
-  const { data, playersById, matches } = useTeam()
+  const { data, playersById, matches, currentUser } = useTeam()
   const player = playerId ? playersById.get(playerId) : undefined
   const logs = useMemo(
     () => (playerId ? getPlayerMatchLogs(playerId, matches) : []),
@@ -56,6 +56,8 @@ export function PlayerDrawer({
     .filter((log) => log.attendance > 0)
     .slice(0, 10)
   const hasStats = player.goals > 0 || player.assists > 0 || player.attendance > 0
+  const isSelf = currentUser?.playerId === player.id
+  const canEdit = currentUser?.role === 'player'
 
   return (
     <Drawer open onClose={onClose} ariaLabel={`${player.name}的球员资料`}>
@@ -67,7 +69,7 @@ export function PlayerDrawer({
           </div>
           <div className="player-drawer__topline">
             <span className="drawer-kicker">PLAYER PROFILE · {data.meta.season}</span>
-            <span className="drawer-chip">球员档案</span>
+            <span className="drawer-chip">{isSelf ? '我的档案' : '球员档案'}</span>
           </div>
           <div className="player-drawer__identity">
             <Avatar name={player.name} seed={player.id} size="xl" />
@@ -81,14 +83,16 @@ export function PlayerDrawer({
               <p>流浪者足球俱乐部 · {data.meta.season} 赛季</p>
             </div>
           </div>
-          <button
-            type="button"
-            className="btn btn--light btn--sm player-drawer__edit"
-            onClick={() => onEdit(player.id)}
-          >
-            <Pencil size={15} />
-            编辑资料
-          </button>
+          {canEdit ? (
+            <button
+              type="button"
+              className="btn btn--light btn--sm player-drawer__edit"
+              onClick={() => onEdit(player.id)}
+            >
+              <Pencil size={15} />
+              编辑资料
+            </button>
+          ) : null}
         </header>
 
         <div className="player-drawer__body">
