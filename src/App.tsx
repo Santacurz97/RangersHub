@@ -208,6 +208,7 @@ export default function App() {
               setSearchOpen(true)
             }}
             onOpenSettings={() => setSettingsOpen(true)}
+            onOpenPlayer={openPlayer}
           />
           <main id="main-content" className="content" tabIndex={-1}>
             <div className="page-motion" key={`${page}:${state.activeSeasonId}`}>
