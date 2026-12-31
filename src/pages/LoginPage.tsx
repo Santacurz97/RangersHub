@@ -43,12 +43,11 @@ export function LoginPage() {
           </span>
 
           <div className="login-brand">
-            <span className="brand-mark" aria-hidden="true">
-              <span>W</span>
-              <i />
+            <span className="brand-mark brand-mark--crest">
+              <img src="/rangers-crest.png" alt="" />
             </span>
             <div className="brand-copy login-brand__copy">
-              <strong>WANDERERS</strong>
+              <strong>RANGERS</strong>
               <span>流浪者足球俱乐部</span>
             </div>
           </div>
@@ -96,7 +95,7 @@ export function LoginPage() {
           </div>
 
           <p className="login-hero__footer">
-            <span>WANDERERS FC</span>
+            <span>RANGERS FC</span>
             <span>{data.meta.season} SEASON</span>
             <span>每一场，都算数。</span>
           </p>

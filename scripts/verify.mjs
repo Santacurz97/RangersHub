@@ -115,10 +115,21 @@ try {
   await settle(page)
   // The gate is username-only: an empty submit is rejected, a roster name is a player.
   assert.equal(await page.locator('.login-page').isVisible(), true)
+  assert.equal(await page.title(), 'RANGERS FC · 球队管理台')
+  assert.match(await page.locator('.login-brand').innerText(), /RANGERS/)
+  assert.equal(
+    await page.locator('.login-brand img').evaluate((img) => img.complete && img.naturalWidth > 0),
+    true,
+  )
   await page.locator('.login-submit').click()
   await page.locator('.field__error').waitFor()
   assert.match(await page.locator('.field__error').innerText(), /请输入你的名字/)
   await signIn(page, '马帅')
+  assert.match(await page.locator('.sidebar__brand').innerText(), /RANGERS/)
+  assert.equal(
+    await page.locator('.sidebar__brand img').evaluate((img) => img.complete && img.naturalWidth > 0),
+    true,
+  )
   assert.match(await page.locator('.sidebar__user').innerText(), /马帅[\s\S]*球员/)
   assert.match(await page.locator('.my-season').innerText(), /马帅[\s\S]*球员/)
   assert.match(await page.locator('h1').innerText(), /马帅/)
@@ -216,6 +227,11 @@ try {
   await page.locator('.match-drawer').waitFor()
   await settle(page)
   assert.match(await page.locator('.match-score').innerText(), /13\s*:\s*6/)
+  assert.equal(await page.locator('.match-drawer__team--home small').innerText(), 'RANGERS')
+  assert.equal(
+    await page.locator('.match-drawer__team--home img').evaluate((img) => img.complete && img.naturalWidth > 0),
+    true,
+  )
   await page.locator('.drawer__close').click()
   await page.locator('.drawer').waitFor({ state: 'detached' })
   await page.locator('.match-toolbar .segmented__item').filter({ hasText: '负' }).click()

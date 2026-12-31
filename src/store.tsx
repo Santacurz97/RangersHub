@@ -647,7 +647,7 @@ export function TeamProvider({ children }: { children: ReactNode }) {
       const emptyData: TeamData = {
         meta: {
           teamName: active.data.meta.teamName || '流浪者',
-          teamNameEn: active.data.meta.teamNameEn || 'WANDERERS FC',
+          teamNameEn: active.data.meta.teamNameEn || 'RANGERS FC',
           season,
           sourceFile: '新赛季 · 待导入',
           generatedAt: now,

@@ -216,7 +216,7 @@ export default function App() {
             </div>
           </main>
           <footer className="site-footer">
-            <span>WANDERERS FC · {data.meta.season} 赛季管理台</span>
+            <span>RANGERS FC · {data.meta.season} 赛季管理台</span>
             <span>数据来自赛季统计表，本地资料自动保存在此浏览器</span>
           </footer>
         </div>

@@ -94,11 +94,11 @@ export function MatchDrawer({ matchId, onClose, onOpenPlayer }: MatchDrawerProps
 
           <div className="match-drawer__scoreboard">
             <div className="match-drawer__team match-drawer__team--home">
-              <span className="team-crest" aria-hidden="true">
-                W
+              <span className="team-crest team-crest--rangers" aria-hidden="true">
+                <img src="/rangers-crest.png" alt="" />
               </span>
               <strong>流浪者</strong>
-              <small>WANDERERS</small>
+              <small>RANGERS</small>
             </div>
             <ScoreDisplay match={match} />
             <div className="match-drawer__team match-drawer__team--away">

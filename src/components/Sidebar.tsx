@@ -50,12 +50,11 @@ export function Sidebar({
   return (
     <aside className={`sidebar ${open ? 'is-open' : ''}`} aria-label="主导航">
       <div className="sidebar__brand">
-        <span className="brand-mark" aria-hidden="true">
-          <span>W</span>
-          <i />
+        <span className="brand-mark brand-mark--crest">
+          <img src="/rangers-crest.png" alt="" />
         </span>
         <div className="brand-copy">
-          <strong>WANDERERS</strong>
+          <strong>RANGERS</strong>
           <span>流浪者足球俱乐部</span>
         </div>
         <button

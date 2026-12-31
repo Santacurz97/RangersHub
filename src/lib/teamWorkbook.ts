@@ -783,7 +783,7 @@ export async function parseTeamWorkbookBytes(
   const data: TeamData = {
     meta: {
       teamName: '流浪者',
-      teamNameEn: 'WANDERERS FC',
+      teamNameEn: 'RANGERS FC',
       season: String(seasonYear),
       sourceFile: fileName,
       generatedAt,

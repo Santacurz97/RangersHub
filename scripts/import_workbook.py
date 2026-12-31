@@ -223,7 +223,7 @@ def main() -> None:
     payload = {
         "meta": {
             "teamName": "流浪者",
-            "teamNameEn": "WANDERERS FC",
+            "teamNameEn": "RANGERS FC",
             "season": SEASON,
             "sourceFile": source.name,
             "generatedAt": dt.datetime.now().isoformat(timespec="seconds"),

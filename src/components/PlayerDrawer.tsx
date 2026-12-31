@@ -64,7 +64,7 @@ export function PlayerDrawer({
       <div className="player-drawer">
         <header className="player-drawer__hero">
           <div className="player-drawer__hero-art" aria-hidden="true">
-            <span>W</span>
+            <span>R</span>
             <i />
           </div>
           <div className="player-drawer__topline">
