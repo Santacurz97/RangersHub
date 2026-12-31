@@ -4,19 +4,19 @@
     "teamNameEn": "RANGERS FC",
     "season": "2026",
     "sourceFile": "数据表.xlsx",
-    "generatedAt": "2026-12-17T18:10:10",
-    "totalMatches": 62,
-    "statsMatches": 58,
+    "generatedAt": "2026-12-31T12:24:20",
+    "totalMatches": 65,
+    "statsMatches": 61,
     "untrackedDates": [
       "2026-04-25",
       "2026-05-09",
       "2026-06-02",
       "2026-07-05"
     ],
-    "completeScoreMatches": 56,
-    "totalPlayerGoals": 540.0,
-    "totalPlayerAssists": 478.9,
-    "totalAttendance": 631.5
+    "completeScoreMatches": 59,
+    "totalPlayerGoals": 560.0,
+    "totalPlayerAssists": 494.9,
+    "totalAttendance": 663.0
   },
   "players": [
     {
@@ -24,63 +24,63 @@
       "name": "胡杨",
       "goals": 21,
       "assists": 23,
-      "attendance": 56
+      "attendance": 58.5
     },
     {
       "id": "p02",
       "name": "范晓萌",
-      "goals": 66,
-      "assists": 97.9,
-      "attendance": 54
+      "goals": 70,
+      "assists": 100.9,
+      "attendance": 57
     },
     {
       "id": "p03",
       "name": "唐毅",
-      "goals": 75,
-      "assists": 59,
-      "attendance": 53
+      "goals": 79,
+      "assists": 63,
+      "attendance": 56
     },
     {
       "id": "p04",
       "name": "杨守龙",
-      "goals": 131,
-      "assists": 60,
-      "attendance": 51
+      "goals": 137,
+      "assists": 61,
+      "attendance": 53
     },
     {
       "id": "p05",
       "name": "钱宇",
       "goals": 7,
-      "assists": 7,
-      "attendance": 49.75
+      "assists": 8,
+      "attendance": 51.75
     },
     {
       "id": "p06",
       "name": "马帅",
       "goals": 23,
-      "assists": 28,
-      "attendance": 39
+      "assists": 29,
+      "attendance": 41
     },
     {
       "id": "p07",
       "name": "陈科",
-      "goals": 39,
-      "assists": 32,
-      "attendance": 35.75
+      "goals": 40,
+      "assists": 33,
+      "attendance": 37.75
     },
     {
       "id": "p08",
       "name": "陈寅恪",
       "goals": 2,
       "assists": 5,
-      "attendance": 35
+      "attendance": 36
     },
     {
       "id": "p09",
       "name": "包绍龙",
       "goals": 3,
-      "assists": 3,
-      "attendance": 28
+      "assists": 4,
+      "attendance": 31
     },
     {
       "id": "p10",
@@ -92,22 +92,22 @@
     {
       "id": "p11",
       "name": "刘林勇",
-      "goals": 23,
+      "goals": 24,
       "assists": 28,
-      "attendance": 21
+      "attendance": 23
     },
     {
       "id": "p12",
-      "name": "苏世杰",
-      "goals": 31,
-      "assists": 20,
-      "attendance": 19
+      "name": "阙龙",
+      "goals": 8,
+      "assists": 11,
+      "attendance": 21
     },
     {
       "id": "p13",
-      "name": "阙龙",
-      "goals": 8,
-      "assists": 10,
+      "name": "苏世杰",
+      "goals": 31,
+      "assists": 20,
       "attendance": 19
     },
     {
@@ -122,7 +122,7 @@
       "name": "吴恒锐",
       "goals": 14,
       "assists": 23,
-      "attendance": 17
+      "attendance": 18
     },
     {
       "id": "p16",
@@ -147,16 +147,16 @@
     },
     {
       "id": "p19",
-      "name": "靳世鹏",
-      "goals": 12,
-      "assists": 5,
-      "attendance": 10
-    },
-    {
-      "id": "p20",
       "name": "陈翔宇",
       "goals": 31,
       "assists": 15,
+      "attendance": 11
+    },
+    {
+      "id": "p20",
+      "name": "靳世鹏",
+      "goals": 12,
+      "assists": 5,
       "attendance": 10
     },
     {
@@ -175,50 +175,50 @@
     },
     {
       "id": "p23",
+      "name": "林宇",
+      "goals": 9,
+      "assists": 8,
+      "attendance": 7
+    },
+    {
+      "id": "p24",
       "name": "徐文风",
       "goals": 2,
       "assists": 3,
       "attendance": 6
     },
     {
-      "id": "p24",
-      "name": "林宇",
-      "goals": 7,
-      "assists": 7,
-      "attendance": 6
+      "id": "p25",
+      "name": "张一凡",
+      "goals": 2,
+      "assists": 4,
+      "attendance": 5
     },
     {
-      "id": "p25",
+      "id": "p26",
+      "name": "王予",
+      "goals": 2,
+      "assists": 3,
+      "attendance": 5
+    },
+    {
+      "id": "p27",
       "name": "李建堂",
       "goals": 4,
       "assists": 4,
       "attendance": 4
     },
     {
-      "id": "p26",
+      "id": "p28",
       "name": "曾梓奥",
       "goals": 0,
       "assists": 0,
       "attendance": 3
     },
     {
-      "id": "p27",
+      "id": "p29",
       "name": "褚俊杰",
       "goals": 1,
-      "assists": 1,
-      "attendance": 3
-    },
-    {
-      "id": "p28",
-      "name": "张一凡",
-      "goals": 2,
-      "assists": 4,
-      "attendance": 3
-    },
-    {
-      "id": "p29",
-      "name": "王予",
-      "goals": 0,
       "assists": 1,
       "attendance": 3
     },
@@ -375,7 +375,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -412,12 +412,12 @@
       "guests": [],
       "scorers": [
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 2
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -476,7 +476,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -486,7 +486,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         },
@@ -533,7 +533,7 @@
           "value": 1
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 1
         },
@@ -555,7 +555,7 @@
           "value": 3
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 3
         },
@@ -632,7 +632,7 @@
           "value": 1
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 1
         }
@@ -657,12 +657,12 @@
       ],
       "scorers": [
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 4
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 2
         },
@@ -689,12 +689,12 @@
           "value": 2
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 1
         },
@@ -741,7 +741,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -751,18 +751,18 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         },
         {
           "playerId": "p23",
-          "name": "徐文风",
+          "name": "林宇",
           "value": 1
         },
         {
           "playerId": "p24",
-          "name": "林宇",
+          "name": "徐文风",
           "value": 1
         }
       ],
@@ -783,7 +783,7 @@
       "guests": [],
       "scorers": [
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 6
         },
@@ -793,12 +793,12 @@
           "value": 2
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 2
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 2
         },
@@ -835,7 +835,7 @@
           "value": 4
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 2
         },
@@ -845,7 +845,7 @@
           "value": 2
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 2
         },
@@ -855,7 +855,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         },
@@ -918,12 +918,12 @@
         },
         {
           "playerId": "p19",
-          "name": "靳世鹏",
+          "name": "陈翔宇",
           "value": 1
         },
         {
           "playerId": "p20",
-          "name": "陈翔宇",
+          "name": "靳世鹏",
           "value": 1
         },
         {
@@ -932,7 +932,7 @@
           "value": 1
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 1
         }
@@ -961,7 +961,7 @@
           "value": 2
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -976,7 +976,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -993,7 +993,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -1035,7 +1035,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -1045,7 +1045,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -1220,7 +1220,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -1294,7 +1294,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -1309,7 +1309,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -1462,7 +1462,7 @@
           "value": 2
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -1521,7 +1521,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -2097,7 +2097,7 @@
           "value": 1
         },
         {
-          "playerId": "p27",
+          "playerId": "p29",
           "name": "褚俊杰",
           "value": 1
         }
@@ -2119,12 +2119,12 @@
       "guests": [],
       "scorers": [
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 9
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 4
         },
@@ -2144,19 +2144,19 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
       ],
       "assisters": [
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 4
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 3
         },
@@ -2238,18 +2238,18 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
         {
           "playerId": "p19",
-          "name": "靳世鹏",
+          "name": "陈翔宇",
           "value": 1
         },
         {
           "playerId": "p20",
-          "name": "陈翔宇",
+          "name": "靳世鹏",
           "value": 1
         }
       ],
@@ -2287,7 +2287,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -2304,7 +2304,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -2346,12 +2346,12 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         }
@@ -2509,7 +2509,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -2531,7 +2531,7 @@
           "value": 2
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         }
@@ -2568,7 +2568,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -2578,7 +2578,7 @@
           "value": 1
         },
         {
-          "playerId": "p27",
+          "playerId": "p29",
           "name": "褚俊杰",
           "value": 1
         }
@@ -2639,7 +2639,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -2659,7 +2659,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -2683,7 +2683,7 @@
       ],
       "scorers": [
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 4
         },
@@ -2715,7 +2715,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         },
@@ -2767,7 +2767,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -2823,7 +2823,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -2838,7 +2838,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         },
@@ -2848,7 +2848,7 @@
           "value": 1
         },
         {
-          "playerId": "p26",
+          "playerId": "p28",
           "name": "曾梓奥",
           "value": 1
         }
@@ -2890,7 +2890,7 @@
           "value": 2
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -2959,12 +2959,12 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
         {
-          "playerId": "p26",
+          "playerId": "p28",
           "name": "曾梓奥",
           "value": 1
         }
@@ -3119,7 +3119,7 @@
       ],
       "scorers": [
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         }
@@ -3173,7 +3173,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -3193,7 +3193,7 @@
           "value": 1
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         }
@@ -3277,7 +3277,7 @@
           "value": 2
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -3329,12 +3329,12 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
         {
-          "playerId": "p26",
+          "playerId": "p28",
           "name": "曾梓奥",
           "value": 1
         }
@@ -3388,7 +3388,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -3429,7 +3429,7 @@
       ],
       "assisters": [
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -3471,7 +3471,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -3486,7 +3486,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -3510,7 +3510,7 @@
       ],
       "scorers": [
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 7
         },
@@ -3525,7 +3525,7 @@
           "value": 3
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 3
         },
@@ -3567,7 +3567,7 @@
           "value": 2
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 2
         },
@@ -3597,7 +3597,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -3640,12 +3640,12 @@
         },
         {
           "playerId": "p12",
-          "name": "苏世杰",
+          "name": "阙龙",
           "value": 1
         },
         {
           "playerId": "p13",
-          "name": "阙龙",
+          "name": "苏世杰",
           "value": 1
         },
         {
@@ -3720,7 +3720,7 @@
           "value": 3
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 2
         },
@@ -3745,7 +3745,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -3792,7 +3792,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -3807,7 +3807,7 @@
           "value": 1
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 1
         },
@@ -3859,7 +3859,7 @@
           "value": 1
         },
         {
-          "playerId": "p27",
+          "playerId": "p29",
           "name": "褚俊杰",
           "value": 1
         }
@@ -3881,7 +3881,7 @@
           "value": 3
         },
         {
-          "playerId": "p27",
+          "playerId": "p29",
           "name": "褚俊杰",
           "value": 1
         }
@@ -3928,12 +3928,12 @@
           "value": 1
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 1
         },
         {
-          "playerId": "p27",
+          "playerId": "p29",
           "name": "褚俊杰",
           "value": 1
         }
@@ -3965,7 +3965,7 @@
           "value": 3
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 3
         },
@@ -4017,7 +4017,7 @@
           "value": 1
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 1
         },
@@ -4079,12 +4079,12 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 1
         }
@@ -4113,7 +4113,7 @@
           "value": 1
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 1
         },
@@ -4145,7 +4145,7 @@
           "value": 1
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 1
         },
@@ -4192,7 +4192,7 @@
           "value": 1
         },
         {
-          "playerId": "p25",
+          "playerId": "p27",
           "name": "李建堂",
           "value": 1
         }
@@ -4281,7 +4281,7 @@
           "value": 1
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 1
         }
@@ -4325,7 +4325,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         }
@@ -4404,7 +4404,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -4601,7 +4601,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         }
@@ -4648,7 +4648,7 @@
           "value": 2
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -4700,7 +4700,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -4710,7 +4710,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -4742,7 +4742,7 @@
           "value": 4
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 4
         },
@@ -4784,7 +4784,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -4821,7 +4821,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -4831,7 +4831,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         },
@@ -4868,7 +4868,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         }
@@ -4880,7 +4880,7 @@
           "value": 2
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         }
@@ -4937,7 +4937,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -4996,7 +4996,7 @@
           "value": 4
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 2
         },
@@ -5043,7 +5043,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -5082,7 +5082,7 @@
           "value": 6
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 2
         },
@@ -5114,7 +5114,7 @@
           "value": 3
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 2
         },
@@ -5176,7 +5176,7 @@
           "value": 1
         },
         {
-          "playerId": "p19",
+          "playerId": "p20",
           "name": "靳世鹏",
           "value": 1
         }
@@ -5363,7 +5363,7 @@
           "value": 1
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         },
@@ -5450,7 +5450,7 @@
           "value": 1
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         }
@@ -5594,7 +5594,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         },
@@ -5661,7 +5661,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -5686,12 +5686,12 @@
       ],
       "scorers": [
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 5
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 2
         },
@@ -5713,7 +5713,7 @@
       ],
       "assisters": [
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 3
         },
@@ -5761,12 +5761,12 @@
         },
         {
           "playerId": "p12",
-          "name": "苏世杰",
+          "name": "阙龙",
           "value": 1
         },
         {
           "playerId": "p13",
-          "name": "阙龙",
+          "name": "苏世杰",
           "value": 1
         },
         {
@@ -5775,7 +5775,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -5812,7 +5812,7 @@
           "value": 5
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 4
         },
@@ -5844,7 +5844,7 @@
       ],
       "assisters": [
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 7
         },
@@ -5931,7 +5931,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -5978,7 +5978,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -6042,17 +6042,17 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         },
         {
-          "playerId": "p29",
+          "playerId": "p26",
           "name": "王予",
           "value": 1
         }
@@ -6074,7 +6074,7 @@
       "guests": [],
       "scorers": [
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 5
         },
@@ -6121,7 +6121,7 @@
           "value": 3
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 3
         },
@@ -6188,7 +6188,7 @@
           "value": 1
         },
         {
-          "playerId": "p20",
+          "playerId": "p19",
           "name": "陈翔宇",
           "value": 1
         }
@@ -6463,7 +6463,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -6500,7 +6500,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -6623,7 +6623,7 @@
           "value": 2
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         },
@@ -6633,7 +6633,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -6650,7 +6650,7 @@
           "value": 2
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         },
@@ -6670,7 +6670,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -6712,12 +6712,12 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
         {
-          "playerId": "p23",
+          "playerId": "p24",
           "name": "徐文风",
           "value": 1
         }
@@ -6756,7 +6756,7 @@
           "value": 3
         },
         {
-          "playerId": "p28",
+          "playerId": "p25",
           "name": "张一凡",
           "value": 2
         },
@@ -6766,7 +6766,7 @@
           "value": 2
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -6778,7 +6778,7 @@
           "value": 3
         },
         {
-          "playerId": "p28",
+          "playerId": "p25",
           "name": "张一凡",
           "value": 3
         },
@@ -6845,12 +6845,12 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
         {
-          "playerId": "p28",
+          "playerId": "p25",
           "name": "张一凡",
           "value": 1
         }
@@ -6889,7 +6889,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -6901,7 +6901,7 @@
       ],
       "assisters": [
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 3
         },
@@ -6916,7 +6916,7 @@
           "value": 1
         },
         {
-          "playerId": "p28",
+          "playerId": "p25",
           "name": "张一凡",
           "value": 1
         },
@@ -6973,12 +6973,12 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
         {
-          "playerId": "p28",
+          "playerId": "p25",
           "name": "张一凡",
           "value": 1
         }
@@ -7010,7 +7010,7 @@
           "value": 3
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         }
@@ -7032,7 +7032,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -7042,7 +7042,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -7075,12 +7075,12 @@
         },
         {
           "playerId": "p12",
-          "name": "苏世杰",
+          "name": "阙龙",
           "value": 1
         },
         {
           "playerId": "p13",
-          "name": "阙龙",
+          "name": "苏世杰",
           "value": 1
         },
         {
@@ -7089,7 +7089,7 @@
           "value": 1
         },
         {
-          "playerId": "p28",
+          "playerId": "p25",
           "name": "张一凡",
           "value": 1
         }
@@ -7151,7 +7151,7 @@
           "value": 2
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         },
@@ -7203,7 +7203,7 @@
           "value": 1
         },
         {
-          "playerId": "p12",
+          "playerId": "p13",
           "name": "苏世杰",
           "value": 1
         }
@@ -7277,12 +7277,12 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
         {
-          "playerId": "p29",
+          "playerId": "p26",
           "name": "王予",
           "value": 1
         }
@@ -7314,7 +7314,7 @@
           "value": 2
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 2
         },
@@ -7341,12 +7341,12 @@
           "value": 1
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 1
         },
         {
-          "playerId": "p29",
+          "playerId": "p26",
           "name": "王予",
           "value": 1
         },
@@ -7356,7 +7356,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -7408,7 +7408,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
@@ -7418,12 +7418,12 @@
           "value": 1
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 1
         },
         {
-          "playerId": "p29",
+          "playerId": "p26",
           "name": "王予",
           "value": 1
         },
@@ -7462,7 +7462,7 @@
           "value": 2
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
           "value": 2
         },
@@ -7472,7 +7472,7 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         }
@@ -7526,13 +7526,359 @@
           "value": 1
         },
         {
-          "playerId": "p13",
+          "playerId": "p12",
           "name": "阙龙",
           "value": 1
         },
         {
-          "playerId": "p24",
+          "playerId": "p23",
           "name": "林宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m63",
+      "seq": 63,
+      "date": "2026-12-20",
+      "venue": "汉加",
+      "format": "7人",
+      "attendanceRaw": "9+1",
+      "opponent": "华夏之友",
+      "resultRaw": "10比19",
+      "result": "loss",
+      "goalsFor": 10,
+      "goalsAgainst": 19,
+      "guests": [
+        "壮壮"
+      ],
+      "scorers": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 3
+        },
+        {
+          "playerId": "p23",
+          "name": "林宇",
+          "value": 2
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 3
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "林宇",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p19",
+          "name": "陈翔宇",
+          "value": 1
+        },
+        {
+          "playerId": "p23",
+          "name": "林宇",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m64",
+      "seq": 64,
+      "date": "2026-12-23",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11+3",
+      "opponent": "宵夜天团",
+      "resultRaw": "3比4",
+      "result": "loss",
+      "goalsFor": 3,
+      "goalsAgainst": 4,
+      "guests": [
+        "阙龙朋友",
+        "马帅朋友",
+        "李岩"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p26",
+          "name": "王予",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 2
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 0.5
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p05",
+          "name": "钱宇",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p07",
+          "name": "陈科",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p12",
+          "name": "阙龙",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "张一凡",
+          "value": 1
+        },
+        {
+          "playerId": "p26",
+          "name": "王予",
+          "value": 1
+        }
+      ],
+      "hasPlayerStats": true
+    },
+    {
+      "id": "m65",
+      "seq": 65,
+      "date": "2026-12-30",
+      "venue": "三镇",
+      "format": "8人",
+      "attendanceRaw": "11+1",
+      "opponent": "财大养生",
+      "resultRaw": "11比5",
+      "result": "win",
+      "goalsFor": 11,
+      "goalsAgainst": 5,
+      "guests": [
+        "扎西"
+      ],
+      "scorers": [
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 5
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 2
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p26",
+          "name": "王予",
+          "value": 1
+        }
+      ],
+      "assisters": [
+        {
+          "playerId": "p26",
+          "name": "王予",
+          "value": 2
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        }
+      ],
+      "attendees": [
+        {
+          "playerId": "p01",
+          "name": "胡杨",
+          "value": 1
+        },
+        {
+          "playerId": "p02",
+          "name": "范晓萌",
+          "value": 1
+        },
+        {
+          "playerId": "p03",
+          "name": "唐毅",
+          "value": 1
+        },
+        {
+          "playerId": "p04",
+          "name": "杨守龙",
+          "value": 1
+        },
+        {
+          "playerId": "p06",
+          "name": "马帅",
+          "value": 1
+        },
+        {
+          "playerId": "p08",
+          "name": "陈寅恪",
+          "value": 1
+        },
+        {
+          "playerId": "p09",
+          "name": "包绍龙",
+          "value": 1
+        },
+        {
+          "playerId": "p11",
+          "name": "刘林勇",
+          "value": 1
+        },
+        {
+          "playerId": "p15",
+          "name": "吴恒锐",
+          "value": 1
+        },
+        {
+          "playerId": "p25",
+          "name": "张一凡",
+          "value": 1
+        },
+        {
+          "playerId": "p26",
+          "name": "王予",
           "value": 1
         }
       ],

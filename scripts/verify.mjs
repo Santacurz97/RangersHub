@@ -133,7 +133,7 @@ try {
   assert.match(await page.locator('.sidebar__user').innerText(), /马帅[\s\S]*球员/)
   assert.match(await page.locator('.my-season').innerText(), /马帅[\s\S]*球员/)
   assert.match(await page.locator('h1').innerText(), /马帅/)
-  assert.equal(await page.locator('.hero-card .win-ring__label strong').innerText(), '68%')
+  assert.equal(await page.locator('.hero-card .win-ring__label strong').innerText(), '66%')
   assert.equal(await page.locator('.kpi-card').count(), 4)
   assert.equal(await page.locator('.topbar__menu').isVisible(), false)
   assert.equal(await page.locator('.leader-row').first().innerText().then((text) => text.includes('杨守龙')), true)
@@ -159,7 +159,7 @@ try {
   const drawer = page.locator('.drawer')
   await drawer.waitFor()
   await settle(page)
-  assert.match(await page.locator('.player-stat-grid').innerText(), /131/)
+  assert.match(await page.locator('.player-stat-grid').innerText(), /137/)
   await page.locator('.player-drawer__edit').click()
   const editDialog = page.getByRole('dialog', { name: '编辑球员资料' })
   await editDialog.waitFor()
@@ -226,7 +226,7 @@ try {
   await page.locator('.match-row:not(.match-row--head)').first().click()
   await page.locator('.match-drawer').waitFor()
   await settle(page)
-  assert.match(await page.locator('.match-score').innerText(), /13\s*:\s*6/)
+  assert.match(await page.locator('.match-score').innerText(), /11\s*:\s*5/)
   assert.equal(await page.locator('.match-drawer__team--home small').innerText(), 'RANGERS')
   assert.equal(
     await page.locator('.match-drawer__team--home img').evaluate((img) => img.complete && img.naturalWidth > 0),
@@ -235,7 +235,7 @@ try {
   await page.locator('.drawer__close').click()
   await page.locator('.drawer').waitFor({ state: 'detached' })
   await page.locator('.match-toolbar .segmented__item').filter({ hasText: '负' }).click()
-  assert.match(await page.locator('.pagination').innerText(), /共 14 场/)
+  assert.match(await page.locator('.pagination').innerText(), /共 16 场/)
   await page.getByLabel('搜索比赛').fill('凯尔特人')
   assert.equal(await page.locator('.match-row:not(.match-row--head)').count(), 1)
   await page.locator('.search-field > button').click()
@@ -259,7 +259,7 @@ try {
   await page.locator('h1').filter({ hasText: '数据排行' }).waitFor()
   await page.locator('.metric-tab').filter({ hasText: '助攻' }).click()
   assert.match(await page.locator('.podium-card--first').innerText(), /范晓萌/)
-  assert.match(await page.locator('.podium-card--first .podium-card__value').innerText(), /97\.9/)
+  assert.match(await page.locator('.podium-card--first .podium-card__value').innerText(), /100\.9/)
   const [download] = await Promise.all([
     page.waitForEvent('download'),
     page.getByRole('button', { name: '导出榜单' }).click(),
@@ -284,7 +284,8 @@ try {
   await fixtureDialog.waitFor()
   await page.waitForTimeout(140)
   await fixtureDialog.locator('input').nth(0).fill('烟测联队')
-  await fixtureDialog.locator('input[type="date"]').fill('2026-12-25')
+  const fixtureDate = new Date(Date.now() + 14 * 86400000).toISOString().slice(0, 10)
+  await fixtureDialog.locator('input[type="date"]').fill(fixtureDate)
   await fixtureDialog.locator('input[type="time"]').fill('19:30')
   await fixtureDialog.locator('textarea').fill('烟测赛程备注')
   await fixtureDialog.getByRole('button', { name: '保存赛程' }).click()
@@ -374,7 +375,7 @@ try {
     /不是有效的 \.xlsx 文件/,
   )
 
-  // The updated fixture changes the last match 13:6 → 15:9 and 杨守龙 131 → 133 goals.
+  // The updated fixture changes the last match 11:5 → 14:5 and 杨守龙 137 → 140 goals.
   const updatedWorkbook = path.join(
     root,
     'tests',
@@ -385,21 +386,21 @@ try {
   await importDialog.locator('input[type=file]').setInputFiles(updatedWorkbook)
   await importDialog.locator('.import-preview').waitFor()
   await page.waitForTimeout(250)
-  assert.match(await importDialog.locator('.import-summary-grid').innerText(), /62/)
-  assert.match(await importDialog.locator('.import-facts').innerText(), /542/)
-  assert.match(await importDialog.locator('.import-notices').innerText(), /586/)
+  assert.match(await importDialog.locator('.import-summary-grid').innerText(), /65/)
+  assert.match(await importDialog.locator('.import-facts').innerText(), /563/)
+  assert.match(await importDialog.locator('.import-notices').innerText(), /611/)
   await importDialog.getByRole('button', { name: '确认覆盖并更新' }).click()
   await importDialog.waitFor({ state: 'detached' })
   await page.waitForTimeout(500)
-  assert.match(await page.locator('.kpi-card').nth(0).innerText(), /10\.5/)
-  assert.match(await page.locator('.leader-row').first().innerText(), /133/)
-  assert.match(await page.locator('.match-mini').first().innerText(), /15\s*:\s*9/)
+  assert.match(await page.locator('.kpi-card').nth(0).innerText(), /10\.4/)
+  assert.match(await page.locator('.leader-row').first().innerText(), /140/)
+  assert.match(await page.locator('.match-mini').first().innerText(), /14\s*:\s*5/)
 
   // Imported data persists after a full page reload.
   await page.reload({ waitUntil: 'networkidle' })
   await settle(page)
-  assert.match(await page.locator('.kpi-card').nth(0).innerText(), /10\.5/)
-  assert.match(await page.locator('.match-mini').first().innerText(), /15\s*:\s*9/)
+  assert.match(await page.locator('.kpi-card').nth(0).innerText(), /10\.4/)
+  assert.match(await page.locator('.match-mini').first().innerText(), /14\s*:\s*5/)
 
   // Profile edits and manually added players survive, matched by player name.
   await nav('球队阵容').click()
@@ -407,7 +408,7 @@ try {
   assert.equal(await page.locator('.player-card').count(), 40)
   await page.getByLabel('搜索队员').fill('杨守龙')
   const yangCard = page.locator('.player-card').first()
-  assert.match(await yangCard.innerText(), /133/)
+  assert.match(await yangCard.innerText(), /140/)
   assert.equal(await yangCard.locator('.jersey-number').innerText(), '10')
   await page.locator('.search-field > button').click()
   await page.getByLabel('搜索队员').fill('导入保留队员')
@@ -428,12 +429,12 @@ try {
   await page.waitForTimeout(450)
   await nav('赛季总览').click()
   await settle(page)
-  assert.match(await page.locator('.kpi-card').nth(0).innerText(), /10\.4/)
-  assert.match(await page.locator('.match-mini').first().innerText(), /13\s*:\s*6/)
+  assert.match(await page.locator('.kpi-card').nth(0).innerText(), /10\.3/)
+  assert.match(await page.locator('.match-mini').first().innerText(), /11\s*:\s*5/)
   await nav('球队阵容').click()
   await page.getByLabel('搜索队员').fill('杨守龙')
   assert.equal(await page.locator('.jersey-number').innerText(), '10')
-  assert.match(await page.locator('.player-card').innerText(), /131/)
+  assert.match(await page.locator('.player-card').innerText(), /137/)
   await page.locator('.search-field > button').click()
   assert.equal(await page.locator('.player-card').count(), 40)
 
@@ -476,7 +477,7 @@ try {
   await page.waitForTimeout(550)
   assert.match(await page.locator('.season-card').innerText(), /2027 赛季/)
   assert.match(await page.locator('.hero-card__badge').innerText(), /2027 SEASON/)
-  assert.match(await page.locator('.kpi-card').nth(0).innerText(), /10\.4/)
+  assert.match(await page.locator('.kpi-card').nth(0).innerText(), /10\.3/)
   assert.equal(await page.locator('.next-fixture').count(), 0, '新赛季不应带入旧赛季待开赛赛程')
 
   // A new-year import carries the roster profile and custom player but archives 2026.
@@ -485,7 +486,7 @@ try {
   assert.equal(await page.locator('.player-card').count(), 40)
   await page.getByLabel('搜索队员').fill('杨守龙')
   assert.equal(await page.locator('.jersey-number').innerText(), '10')
-  assert.match(await page.locator('.player-card').innerText(), /131/)
+  assert.match(await page.locator('.player-card').innerText(), /137/)
   assert.match(await page.locator('.player-card').innerText(), /前锋/)
   await page.locator('.search-field > button').click()
   await page.getByLabel('搜索队员').fill('导入保留队员')
@@ -509,7 +510,7 @@ try {
   await page.locator('h1').filter({ hasText: '球队阵容' }).waitFor()
   await page.getByLabel('搜索队员').fill('杨守龙')
   assert.equal(await page.locator('.jersey-number').innerText(), '10')
-  assert.match(await page.locator('.player-card').innerText(), /131/)
+  assert.match(await page.locator('.player-card').innerText(), /137/)
   await page.locator('.search-field > button').click()
   assert.equal(await page.locator('.player-card').count(), 40)
   await nav('赛季总览').click()

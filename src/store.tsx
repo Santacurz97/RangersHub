@@ -36,6 +36,7 @@ const SESSION_KEY = 'wanderers-fc-session-v1'
 
 const BASE_DATA = rawData as unknown as TeamData
 const BASE_SEASON = String(BASE_DATA.meta.season || '2026')
+const BASE_DATA_REVISION = BASE_DATA.meta.generatedAt
 
 type UnknownRecord = Record<string, unknown>
 
@@ -236,8 +237,8 @@ function loadState(): PersistedState {
     const text = window.localStorage.getItem(STORAGE_KEY)
     if (!text) return createInitialState()
     const parsed: unknown = JSON.parse(text)
-    if (isPersistedStateV2(parsed)) return parsed
-    if (isRecord(parsed) && parsed.version === 1) return migrateV1(parsed)
+    if (isPersistedStateV2(parsed)) return refreshBuiltinState(parsed)
+    if (isRecord(parsed) && parsed.version === 1) return refreshBuiltinState(migrateV1(parsed))
     return createInitialState()
   } catch {
     return createInitialState()
@@ -348,6 +349,81 @@ function remapProfilesForExistingSeason(
     if (nextId && profile) nextProfiles[nextId] = { ...profile }
   }
   return nextProfiles
+}
+
+function remapProfilesForBuiltinRefresh(
+  existing: SeasonRecord,
+  incomingPlayers: RawPlayer[],
+): Record<string, PlayerProfile> {
+  const previousPlayers = buildPlayers(
+    existing.data,
+    existing.profiles,
+    existing.customPlayers,
+  )
+  const previousBaseNameById = new Map(
+    existing.data.players.map((player) => [player.id, player.name]),
+  )
+  const nextIdByName = new Map(
+    incomingPlayers.map((player) => [normalizePlayerName(player.name), player.id]),
+  )
+  const nextProfiles: Record<string, PlayerProfile> = {}
+  for (const record of existing.customPlayers) {
+    const profile = existing.profiles[record.id]
+    if (profile) nextProfiles[record.id] = profile
+  }
+  for (const previous of previousPlayers) {
+    if (previous.custom) continue
+    // Match by the original roster name so renamed profiles do not lose their edits
+    // when player row order (and therefore positional imported IDs) changes.
+    const baseName = previousBaseNameById.get(previous.id) ?? previous.name
+    const nextId = nextIdByName.get(normalizePlayerName(baseName))
+    const profile = existing.profiles[previous.id]
+    if (nextId && profile) nextProfiles[nextId] = { ...profile }
+  }
+  return nextProfiles
+}
+
+function refreshBuiltinRecord(record: SeasonRecord): SeasonRecord {
+  if (
+    record.source !== 'builtin' ||
+    record.id !== BASE_SEASON ||
+    record.data.meta.generatedAt === BASE_DATA_REVISION
+  ) {
+    return record
+  }
+  return {
+    ...record,
+    fileName: BASE_DATA.meta.sourceFile,
+    importedAt: BASE_DATA_REVISION,
+    data: BASE_DATA,
+    profiles: remapProfilesForBuiltinRefresh(record, BASE_DATA.players),
+  }
+}
+
+function refreshBuiltinState(state: PersistedState): PersistedState {
+  let changed = false
+  const seasons = state.seasons.map((season) => {
+    const next = refreshBuiltinRecord(season)
+    if (next !== season) changed = true
+    return next
+  })
+  let importBackup = state.importBackup
+  if (importBackup) {
+    let backupChanged = false
+    const backupSeasons = importBackup.state.seasons.map((season) => {
+      const next = refreshBuiltinRecord(season)
+      if (next !== season) backupChanged = true
+      return next
+    })
+    if (backupChanged) {
+      changed = true
+      importBackup = {
+        ...importBackup,
+        state: { ...importBackup.state, seasons: backupSeasons },
+      }
+    }
+  }
+  return changed ? { ...state, seasons, importBackup } : state
 }
 
 function carryRosterIntoNewSeason(
